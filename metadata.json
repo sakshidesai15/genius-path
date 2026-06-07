@@ -1,0 +1,6 @@
+{
+  "name": "Genius Path",
+  "description": "Premium RPSC & RSMSSB Exam Preparation Coaching Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
