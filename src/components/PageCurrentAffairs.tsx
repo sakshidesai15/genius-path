@@ -178,7 +178,7 @@ export default function PageCurrentAffairs({
                   {/* Summary Bullets */}
                   <div className="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200/60 space-y-2">
                     <div className="text-[10px] font-mono font-black text-slate-400 uppercase tracking-widest">
-                      CIVIL SERVICES WRITING SYNOPSE:
+                      RPSC & RSMSSB Exams WRITING SYNOPSE:
                     </div>
                     <ul className="space-y-1.5 text-xs text-slate-700 font-sans font-medium">
                       {item.summaryPoints.map((point, idx) => (
@@ -223,7 +223,7 @@ export default function PageCurrentAffairs({
               <BookMarked className="h-5 w-5 text-[#1E40AF]" /> Daily MCQ Practice Portal
             </h2>
             <p className="text-[10px] text-slate-500 mt-1 font-sans font-medium">
-              Daily practice high-yield civil services problems with real-time feedback.
+              Daily practice high-yield RPSC & RSMSSB Exams problems with real-time feedback.
             </p>
           </div>
 

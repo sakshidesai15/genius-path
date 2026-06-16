@@ -1,12 +1,12 @@
 import React from "react";
-import { 
-  MapPin, 
-  Phone, 
-  Mail, 
-  Send, 
-  Clock, 
-  CheckCircle2, 
-  ShieldCheck, 
+import {
+  MapPin,
+  Phone,
+  Mail,
+  Send,
+  Clock,
+  CheckCircle2,
+  ShieldCheck,
   MessageSquare,
   Sparkles
 } from "lucide-react";
@@ -18,7 +18,7 @@ export default function PageContact() {
   const [email, setEmail] = React.useState("");
   const [examInterest, setExamInterest] = React.useState("RAS Foundation");
   const [queryText, setQueryText] = React.useState("");
-  
+
   const [submitted, setSubmitted] = React.useState(false);
   const [errorMsg, setErrorMsg] = React.useState("");
 
@@ -55,17 +55,17 @@ export default function PageContact() {
 
   return (
     <div className="bg-[#FAFBFD] min-h-screen pb-20">
-      
+
       {/* HEADER SPECS - Royal Blue Gradient */}
       <section className="bg-gradient-to-r from-blue-850 via-[#1E40AF] to-blue-700 py-16 px-4 md:px-8 text-white text-center relative rounded-b-[2rem] shadow-md border-b-0">
         <div className="absolute top-0 right-10 w-90 h-90 bg-white/5 rounded-full blur-[100px] pointer-events-none" />
-        
+
         <div className="max-w-4xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/10 border border-white/20 rounded text-xs text-white font-mono tracking-widest uppercase font-bold">
             <MessageSquare className="h-4 w-4 text-amber-300 animate-bounce" /> Academic Counselor Desk
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white">
-            Connect With Our <span className="text-[#F59E0B]">Jaipur Head Office</span>
+            Connect With Our <span className="text-[#F59E0B]">Tonk Head Office</span>
           </h1>
           <p className="text-blue-100 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium">
             Relocate doubts immediately. Submit your state preparation queries or schedule a physical classroom visit with our chief counselors.
@@ -75,14 +75,14 @@ export default function PageContact() {
 
       {/* DUAL COLS FORM & INFOS */}
       <section className="max-w-7xl mx-auto px-4 md:px-8 py-12 grid grid-cols-1 lg:grid-cols-12 gap-12 -mt-8 relative z-20">
-        
+
         {/* LEFT COLUMN: QUERY FORM */}
         <div className="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-xl p-6 sm:p-8 space-y-6">
           <h3 className="font-extrabold text-slate-900 text-lg sm:text-xl font-sans">
             Submit Counsel Request Inquiry
           </h3>
           <p className="text-slate-500 text-xs sm:text-sm font-medium">
-            Provide details below. Standard callback timeframe from Jaipur office is within 4 working hours.
+            Provide details below. Standard callback timeframe from Tonk office is within 4 working hours.
           </p>
 
           {submitted ? (
@@ -94,7 +94,7 @@ export default function PageContact() {
                   We have cataloged your credentials. An academic counselor will reach out via mobile call or WhatsApp promptly.
                 </p>
               </div>
-              <button 
+              <button
                 onClick={() => setSubmitted(false)}
                 className="px-4 py-2 bg-[#1E40AF] hover:bg-blue-800 text-white rounded-xl text-xs font-bold font-sans cursor-pointer"
               >
@@ -191,23 +191,21 @@ export default function PageContact() {
         <div className="lg:col-span-5 space-y-6">
           <div className="bg-white text-slate-800 p-6 rounded-2xl border border-slate-200 shadow-xl space-y-5">
             <h4 className="font-extrabold text-sm uppercase tracking-tight flex items-center gap-2 text-slate-900 font-sans">
-              <Sparkles className="h-5 w-5 text-[#1E40AF]" /> Jaipur Center Directory
+              <Sparkles className="h-5 w-5 text-[#1E40AF]" /> Tonk Center Directory
             </h4>
 
             <div className="space-y-4 text-xs font-sans text-slate-650">
               <div className="flex gap-3 items-start">
                 <MapPin className="h-5 w-5 text-[#1E40AF] shrink-0 mt-0.5" />
                 <p className="leading-relaxed text-slate-600 font-medium">
-                  <strong className="text-slate-950">Corporate Campus:</strong> <br />
-                  Sovereign Tower 3rd Floor, Near Tonk Road, Gopalpura Bypass Crossing, Jaipur, Rajasthan PIN-302018.
+                  Near DEO office, Tonk, Rajasthan - 304001
                 </p>
               </div>
 
               <div className="flex gap-3 items-start border-t border-slate-100 pt-4">
                 <Phone className="h-5 w-5 text-[#1E40AF] shrink-0 mt-0.5" />
                 <p className="leading-relaxed text-slate-600 font-medium">
-                  <strong className="text-slate-950">Mentor Callback Line:</strong> <br />
-                  +91 94140 XXXXX / +91 141 292 XXXX
+                  +91 7340009420
                 </p>
               </div>
 
@@ -215,7 +213,7 @@ export default function PageContact() {
                 <Mail className="h-5 w-5 text-[#1E40AF] shrink-0 mt-0.5" />
                 <p className="leading-relaxed text-slate-600 font-medium">
                   <strong className="text-slate-950">Academic Office Mail:</strong> <br />
-                  counsel@geniuspath.in / support@geniuspath.in
+                  Officialgeniuspath@gmail.com
                 </p>
               </div>
 
@@ -233,19 +231,19 @@ export default function PageContact() {
           {/* Map box simulation */}
           <div className="bg-white p-4 rounded-2xl border border-slate-200 text-center space-y-3 shadow-sm">
             <div className="h-44 rounded-xl bg-slate-50 flex items-center justify-center relative overflow-hidden border border-slate-150">
-              {/* Fake grid aesthetics representing Jaipur bypass */}
+              {/* Fake grid aesthetics representing Tonk bypass */}
               <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:16px_16px] opacity-40" />
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-amber-500 rounded-full animate-ping z-0" />
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3.5 h-3.5 bg-slate-900 border-2 border-amber-400 rounded-full z-10" />
               <div className="absolute bottom-2 left-2 bg-[#1E40AF] text-[10px] text-white py-0.5 px-2 rounded border border-blue-600 font-mono font-bold tracking-wide">
                 Gopalpura Bypass crossing
               </div>
-              
+
               {/* Fake road vectors */}
               <div className="absolute top-1/2 left-0 w-full h-0.5 bg-slate-200" />
               <div className="absolute top-0 left-1/2 w-0.5 h-full bg-slate-200" />
             </div>
-            
+
             <span className="text-[10px] font-mono font-black text-slate-400 block uppercase">
               📍 METERS FROM METRO LINE STATION PILLAR #84
             </span>

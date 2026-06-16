@@ -78,10 +78,11 @@ export default function PageCourses({
             <Sparkles className="h-3 w-3 text-[#F59E0B]" /> State Certified Pedagogy
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white">
-            Elite Civil Services <span className="text-[#F59E0B]">Coaching Modules</span>
+            All Competitive Exam <br />
+            <span className="text-[#F59E0B]">of RPSC & RSMSSB</span>
           </h1>
           <p className="text-blue-100 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium">
-            Acquire systemic conceptual strength. Explore curated syllabus blueprints, dedicated sectional mock indices, and personalized interview mentoring structures.
+            Master the state civil and subordinate examination cycle. Learn exclusively from a core team of Government Selected mentors specializing in RPSC selection blueprints.
           </p>
         </div>
       </section>
@@ -112,8 +113,8 @@ export default function PageCourses({
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
                   className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition border cursor-pointer ${selectedCategory === cat
-                      ? "bg-[#1E40AF] border-[#1E40AF] text-white shadow-sm"
-                      : "bg-slate-50 border-slate-150 text-slate-600 hover:text-slate-900 hover:bg-slate-100"
+                    ? "bg-[#1E40AF] border-[#1E40AF] text-white shadow-sm"
+                    : "bg-slate-50 border-slate-150 text-slate-600 hover:text-slate-900 hover:bg-slate-100"
                     }`}
                 >
                   {cat}

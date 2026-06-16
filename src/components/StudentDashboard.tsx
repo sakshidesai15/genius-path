@@ -118,9 +118,9 @@ export default function StudentDashboard({
 
   // Profile Edit fields
   const [profileSSO, setProfileSSO] = React.useState("SSO_GENIUS_2026");
-  const [profileEmail, setProfileEmail] = React.useState("student@geniuspath.com");
-  const [profilePhone, setProfilePhone] = React.useState("+91 94140 XXXXX");
-  const [profileDivision, setProfileDivision] = React.useState("Jaipur Division");
+  const [profileEmail, setProfileEmail] = React.useState("Officialgeniuspath@gmail.com");
+  const [profilePhone, setProfilePhone] = React.useState("+91 7340009420");
+  const [profileDivision, setProfileDivision] = React.useState("Tonk Division");
   const [profileTargetYear, setProfileTargetYear] = React.useState("2026");
   const [profileSuccessState, setProfileSuccessState] = React.useState(false);
 
@@ -849,7 +849,7 @@ export default function StudentDashboard({
                         onChange={(e) => setProfileDivision(e.target.value)}
                         className="w-full bg-slate-50 border border-slate-250 focus:border-[#F59E0B] focus:bg-white rounded-xl px-4 py-3 text-xs sm:text-sm text-[#0F172A] focus:outline-none"
                       >
-                        <option value="Jaipur Division">Jaipur Division</option>
+                        <option value="Tonk Division">Tonk Division</option>
                         <option value="Jodhpur Division">Jodhpur Division</option>
                         <option value="Udaipur Division">Udaipur Division</option>
                         <option value="Kota Division">Kota Division</option>

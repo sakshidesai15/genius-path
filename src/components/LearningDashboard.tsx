@@ -261,7 +261,7 @@ export default function LearningDashboard({
                                 <h5 className="text-sm font-bold text-white flex items-center gap-2">
                                   ⚡ Stage 4: Greater Rajasthan (30 March 1949)
                                 </h5>
-                                <p className="text-xs text-slate-300">Addition of Jaipur, Jodhpur, Bikaner, Jaisalmer.</p>
+                                <p className="text-xs text-slate-300">Addition of Tonk, Jodhpur, Bikaner, Jaisalmer.</p>
                                 <p className="text-xs text-[#F59E0B] font-mono font-bold">This is why 30th March is celebrated as Rajasthan Diwas!</p>
                               </div>
                             )}
@@ -271,7 +271,7 @@ export default function LearningDashboard({
                                 <h5 className="text-sm font-bold text-white flex items-center gap-2">
                                   🏛️ Sectional Committees appointed
                                 </h5>
-                                <p className="text-xs text-slate-300">P. Satyanarayan Rao Committee recommended Jaipur as official Capital.</p>
+                                <p className="text-xs text-slate-300">P. Satyanarayan Rao Committee recommended Tonk as official Capital.</p>
                                 <p className="text-xs text-slate-400">High Court set in Jodhpur, Forest section in Kota.</p>
                               </div>
                             )}

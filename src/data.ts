@@ -6,7 +6,7 @@ export const examsList: ExamItem[] = [
     id: "ras",
     name: "RAS PRE (Rajasthan Administrative Services)",
     category: "RPSC",
-    description: "The premier civil service exam of Rajasthan for administrative, police, and revenue accounts positions.",
+    description: "The premier RPSC & RSMSSB exam of Rajasthan for administrative, police, and revenue accounts positions.",
     syllabus: ["Rajasthan History & Culture", "Indian & Rajasthan Geography", "Polity & Economy", "Science & Tech", "Reasoning & Mental Ability"],
     duration: "3 Stage (Prelims, Mains, Interview)",
     totalMarks: 200 // Prelims setup
@@ -197,10 +197,10 @@ export const currentAffairsList: CurrentAffairsItem[] = [
     title: "National Clean Air Programme (NCAP) Action Plans for 5 Rajasthan Cities",
     category: "National",
     date: "June 05, 2026",
-    content: "Under the central NCAP directive, action plans have been structured for Jaipur, Jodhpur, Udaipur, Kota, and Alwar to reduce particulate matter by 40% by 2026. Specialized dust suppression sprinklers, micro-sensory air monitoring networks, and zero-emission e-mobility hubs are being heavily funded.",
+    content: "Under the central NCAP directive, action plans have been structured for Tonk, Jodhpur, Udaipur, Kota, and Alwar to reduce particulate matter by 40% by 2026. Specialized dust suppression sprinklers, micro-sensory air monitoring networks, and zero-emission e-mobility hubs are being heavily funded.",
     summaryPoints: [
       "Udaipur is designated as the first model 'Green Lake Transport zone'.",
-      "Special green buffer belts planned along national bypass stretches around Alwar and Jaipur industrial estates."
+      "Special green buffer belts planned along national bypass stretches around Alwar and Tonk industrial estates."
     ]
   },
   {
@@ -246,7 +246,7 @@ export const mcqsList: MCQ[] = [
     id: "m-2",
     question: "Which of the following cities in Rajasthan has been selected to be developed as the first model 'Green Lake Clean Transport Zone' under NCAP active schemes?",
     options: [
-      "Jaipur",
+      "Tonk",
       "Jodhpur",
       "Udaipur",
       "Ajmer"
@@ -313,7 +313,7 @@ export const testimonialsList: Testimonial[] = [
     examCleared: "RAS - RPS Executive",
     year: "2025",
     rank: "DYSP Rank 29",
-    text: "Coming from a rural background of Barmer, expensive offline coachings in Jaipur were out of reach. Genius Path provided world-class pedagogy on my phone at extremely affordable rates.",
+    text: "Coming from a rural background of Barmer, expensive offline coachings in Tonk were out of reach. Genius Path provided world-class pedagogy on my phone at extremely affordable rates.",
     image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=200&h=200",
     rating: 5
   },
@@ -332,7 +332,7 @@ export const testimonialsList: Testimonial[] = [
     name: "Ramesh Kumar Yadav",
     examCleared: "RSMSSB Patwari",
     year: "2025",
-    rank: "Rank 15 (Jaipur Division)",
+    rank: "Rank 15 (Tonk Division)",
     text: "Genius Path CET shield batches solved all math speed limitations for me. The performance analytics inside the student dashboard highlights precise weak topics to improve focus. Simply amazing!",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200&h=200",
     rating: 5

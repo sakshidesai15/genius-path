@@ -221,7 +221,7 @@ export default function PageCourseDetails({
                       <strong className="text-slate-850 text-slate-900 font-bold block">15+ Years</strong> Focus on RPSC exam blueprints.
                     </div>
                     <div className="p-3 bg-[#F8FAFC] border border-slate-100 rounded-xl">
-                      <strong className="text-slate-850 text-slate-900 font-bold block">120+ Batch Cycles</strong> Taught and guided in physical Jaipur classes.
+                      <strong className="text-slate-850 text-slate-900 font-bold block">120+ Batch Cycles</strong> Taught and guided in physical Tonk classes.
                     </div>
                   </div>
                 </div>
@@ -318,7 +318,7 @@ export default function PageCourseDetails({
                 </li>
                 <li className="flex gap-2.5 items-start">
                   <CheckCircle2 className="h-4 w-4 text-[#1E40AF] shrink-0 mt-0.5" />
-                  <span className="font-semibold text-slate-650">Active support chat with mentors from Jaipur office</span>
+                  <span className="font-semibold text-slate-650">Active support chat with mentors from Tonk office</span>
                 </li>
               </ul>
             </div>

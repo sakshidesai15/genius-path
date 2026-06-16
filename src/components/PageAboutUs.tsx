@@ -4,10 +4,10 @@ import { Award, Compass, Heart, Globe, Play, Sparkles, CheckCircle2, ChevronRigh
 export default function PageAboutUs() {
 
   const milestones = [
-    { year: "2018", title: "The Initial Spark in Jaipur", desc: "Hari Ram Gurjar established the first offline answer-writing workshop for RAS aspirants in Jaipur's coaching hub." },
-    { year: "2021", title: "Going Digital Province-Wide", desc: "Launched remote learning modules to support aspirants in rural Barmer, Jaisalmer, Pali, and Mewar who couldn't relocate." },
-    { year: "2024", title: "Record Topper Milestones", desc: "Honored to secure state rank 12 (SDM Sunita) and rank 29 (DYSP Vikram) in the RPSC civil recruitment list." },
-    { year: "2026", title: "Smart Hybrid Sync Launch", desc: "Commenced live foundations syncing remote portals with physical smart studios and libraries in Jaipur." }
+    { year: "Expertise", title: "6 Years of Professional Experience", desc: "Genius Path is founded on six years of dedicated pedagogical mastery, bringing a verified scientific approach to RPSC and RSMSSB examination cycles." },
+    { year: "The Edge", title: "Government Selected Pedagogy", desc: "Our core faculty consists of government-selected specialists with deep mastery over state exam patterns and assessment blueprints." },
+    { year: "The Mission", title: "Bridging the Rural Gap", desc: "Empowering aspirants in rural Barmer, Jaisalmer, Pali, and Mewar with top-tier coaching that was previously only available in costly Tonk hub." },
+    { year: "The Result", title: "Verified RPSC Success", desc: "Our proven strategies have consistently helped students secure elite ranks, including SDM and DYSP positions in recent recruitment list." }
   ];
 
   return (
@@ -19,13 +19,13 @@ export default function PageAboutUs() {
 
         <div className="max-w-4xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/10 border border-white/20 rounded text-xs text-white font-mono tracking-widest uppercase font-bold">
-            <Sparkles className="h-4 w-4 text-amber-300 animate-pulse" /> The Legacy Foundation
+            <Sparkles className="h-4 w-4 text-amber-300 animate-pulse" /> The Expert Collective
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white">
-            Our Mission, Vision & <span className="text-[#F59E0B]">Academic Path</span>
+            Our Mission, Vision & <span className="text-[#F59E0B]">Expert Roots</span>
           </h1>
           <p className="text-blue-100 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium">
-            Discover how Genius Path evolved from a small answer feedback group in Jaipur into Rajasthan's most trusted partner for state civil recruitment prep.
+            Genius Path is a specialized academy built on 6 years of experience and led by Government Selected teachers dedicated to bringing elite RPSC & RSMSSB Exams coaching to every village of Rajasthan.
           </p>
         </div>
       </section>

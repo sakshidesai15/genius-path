@@ -32,7 +32,7 @@ export default function PageFaculty() {
             Rooted in <span className="text-[#F59E0B]">Expertise</span>
           </h1>
           <p className="text-blue-100 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium">
-            At Genius Path, we believe in focused mentorship. Connect directly with our visionary lead mentor, veteran educator of civil services excellence.
+            At Genius Path, we believe in focused mentorship. Connect directly with our visionary lead mentor, veteran educator of RPSC & RSMSSB Exams excellence.
           </p>
         </div>
       </section>

@@ -12,13 +12,13 @@ export default function PageGallery() {
       id: 1,
       category: "Topper Felicitations",
       title: "SDM Rank 12 Sunita Choudhary Honor Ceremony",
-      desc: "Our Chief Mentor Hari Ram Gurjar presenting the RPSC certified state medal in our Jaipur bypassed seminar hall.",
+      desc: "Our Chief Mentor Hari Ram Gurjar presenting the RPSC certified state medal in our Tonk bypassed seminar hall.",
       image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=600&h=450"
     },
     {
       id: 2,
       category: "Smart Classrooms",
-      title: "Jaipur Bypass Studio Live Session recording",
+      title: "Tonk Bypass Studio Live Session recording",
       desc: "Synchronizing digital whiteboard slides with remote student feedback dashboards across Rajasthan division.",
       image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=600&h=450"
     },
@@ -26,14 +26,14 @@ export default function PageGallery() {
       id: 3,
       category: "Topper Felicitations",
       title: "DYSP Vikram Singh Felicitation Day",
-      desc: "Honoring state Rank 29 Vikram Singh along with junior batches during the civil services guidance workshop.",
+      desc: "Honoring state Rank 29 Vikram Singh along with junior batches during the RPSC & RSMSSB Exams guidance workshop.",
       image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=600&h=450"
     },
     {
       id: 4,
       category: "Seminars & events",
-      title: "Rajasthan Civil Services Answer Guidance Summit 2025",
-      desc: "Over 800+ aspirants converged in Jaipur seminar yard to map scoring techniques and mains writing models.",
+      title: "Rajasthan RPSC & RSMSSB Exams Answer Guidance Summit 2025",
+      desc: "Over 800+ aspirants converged in Tonk seminar yard to map scoring techniques and mains writing models.",
       image: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&q=80&w=600&h=450"
     },
     {
@@ -69,7 +69,7 @@ export default function PageGallery() {
             Our Campus & <span className="text-[#F59E0B]">Seminar Gallery</span>
           </h1>
           <p className="text-blue-105 text-blue-100 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium">
-            Explore glimpses of our offline topper facilitation awards, physical classrooms, mock halls and physical workspaces in Jaipur.
+            Explore glimpses of our offline topper facilitation awards, physical classrooms, mock halls and physical workspaces in Tonk.
           </p>
         </div>
       </section>
@@ -126,7 +126,7 @@ export default function PageGallery() {
                 </div>
 
                 <div className="border-t border-slate-100 pt-3 flex items-center justify-between">
-                  <span className="text-[10px] text-slate-400 font-mono font-bold uppercase">Jaipur Campus Archives</span>
+                  <span className="text-[10px] text-slate-400 font-mono font-bold uppercase">Tonk Campus Archives</span>
                   <span className="text-[#1E40AF] text-xs font-mono font-bold flex items-center gap-1 uppercase tracking-wider">
                     <Sparkles className="h-3.5 w-3.5 text-[#F59E0B]" /> High Quality
                   </span>

@@ -11,8 +11,8 @@ export default function FounderProfile() {
       color: "from-blue-500/20 to-cyan-500/10 border-blue-500/20"
     },
     {
-      label: "UPSC Civil Services",
-      detail: "Appeared for UPSC Civil Services Interview (3 Times) with high scores in Mains",
+      label: "UPSC RPSC & RSMSSB Exams",
+      detail: "Appeared for UPSC RPSC & RSMSSB Exams Interview (3 Times) with high scores in Mains",
       year: "3 Interviews",
       icon: Trophy,
       color: "from-amber-500/20 to-orange-500/10 border-amber-500/20"
@@ -33,7 +33,7 @@ export default function FounderProfile() {
     },
     {
       label: "Professional Mentorship",
-      detail: "7+ Years of professional civil services training & expert lecture delivery across districts",
+      detail: "7+ Years of professional RPSC & RSMSSB Exams training & expert lecture delivery across districts",
       year: "7+ Years",
       icon: Star,
       color: "from-rose-500/20 to-red-500/10 border-rose-500/20"

@@ -52,7 +52,7 @@ export default function PageHome({
             <div className="lg:col-span-7 text-center lg:text-left space-y-6">
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-xs text-[#1E40AF] font-mono font-bold tracking-wide uppercase">
                 <Sparkles className="h-4 w-4 animate-spin text-[#F59E0B]" />
-                Rajasthan's Premium Civil Services Academy
+                Rajasthan's Premium RPSC & RSMSSB Exams Academy
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight text-slate-900">
@@ -61,7 +61,7 @@ export default function PageHome({
               </h1>
 
               <p className="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-                Unlock your potential for elite state civil service recruitments. Learn directly from distinguished ex-officers, seasoned academic scholars, and actual exam blueprint creators.
+                Unlock your potential for elite state RPSC & RSMSSB recruitments. Learn directly from distinguished Government Selected teachers, seasoned academic scholars, and actual exam blueprint creators.
               </p>
 
               {/* CTAs */}
@@ -85,16 +85,16 @@ export default function PageHome({
               {/* Mini highlights */}
               <div className="grid grid-cols-3 gap-4 pt-8 border-t border-slate-100 max-w-md mx-auto lg:mx-0">
                 <div>
-                  <div className="text-2xl sm:text-3xl font-black text-[#1E40AF]">450+</div>
-                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">RAS Officers</div>
+                  <div className="text-2xl sm:text-3xl font-black text-[#1E40AF]">06+</div>
+                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Years of Mastery</div>
                 </div>
                 <div>
-                  <div className="text-2xl sm:text-3xl font-black text-[#F59E0B]">12K+</div>
-                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Subscribers</div>
+                  <div className="text-2xl sm:text-3xl font-black text-[#F59E0B]">100%</div>
+                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Selected Faculty</div>
                 </div>
                 <div>
-                  <div className="text-2xl sm:text-3xl font-black text-slate-900">99.4%</div>
-                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Satisfaction</div>
+                  <div className="text-2xl sm:text-3xl font-black text-slate-900">Elite</div>
+                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Target Batches</div>
                 </div>
               </div>
             </div>
@@ -154,13 +154,13 @@ export default function PageHome({
       <section className="py-20 px-4 md:px-8 bg-white text-slate-900">
         <div className="max-w-7xl mx-auto">
           <div className="text-center space-y-4 max-w-3xl mx-auto mb-16">
-            <h2 className="text-xs font-mono font-bold tracking-widest text-[#1E40AF] uppercase">The Genius Legacy</h2>
+            <h2 className="text-xs font-mono font-bold tracking-widest text-[#1E40AF] uppercase">The Expert Collective</h2>
             <p className="text-3xl md:text-4xl font-black tracking-tight text-slate-900 leading-tight">
-              Leading Rajasthan's Classrooms To Officers' Chambers
+              6 Years of Pedagogical Mastery, One Singular Vision
             </p>
             <div className="h-1.5 w-24 bg-gradient-to-r from-[#1E40AF] to-blue-400 mx-auto rounded-full" />
             <p className="text-slate-600 font-medium">
-              Headquartered in Jaipur, Genius Path is built on administrative precision, standard academic rigor, and targeted revision cycles.
+              Headquartered in Tonk, Genius Path is founded by a specialized team of Government Selected Selected educators dedicated to high-yield pedagogical models.
             </p>
           </div>
 
@@ -179,9 +179,9 @@ export default function PageHome({
               <div className="w-12 h-12 rounded-xl bg-amber-50 border border-amber-100 flex items-center justify-center">
                 <ShieldCheck className="h-6 w-6 text-[#F59E0B]" />
               </div>
-              <h3 className="text-lg font-bold text-slate-900">Expert Faculty Roster</h3>
+              <h3 className="text-lg font-bold text-slate-900">Government Selected Faculty</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Taught organically by ex-civil servants, collegiate department heads, and Subject Matter Experts who understand the RPSC evaluation matrix.
+                Taught exclusively by a core team of Government Selected teachers who have personally mastered 6 years of the RPSC selection matrix.
               </p>
             </div>
 
@@ -235,7 +235,7 @@ export default function PageHome({
                 <div className="space-y-1">
                   <h4 className="font-extrabold text-[#1E40AF] text-base">Offline Smart Prep Class Sync</h4>
                   <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                    App subscribers receive access to our physical state libraries and special weekend doubt-solving sessions in Jaipur.
+                    App subscribers receive access to our physical state libraries and special weekend doubt-solving sessions in Tonk.
                   </p>
                 </div>
               </div>

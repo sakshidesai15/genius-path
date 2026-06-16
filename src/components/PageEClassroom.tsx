@@ -26,7 +26,7 @@ export default function PageEClassroom({
 
   const [doubtText, setDoubtText] = React.useState("");
   const [messages, setMessages] = React.useState([
-    { id: "1", sender: "Administrator", text: "Welcome to Live Studio Jaipur Division. Live session has commenced.", time: "09:30 AM", isSystem: true },
+    { id: "1", sender: "Administrator", text: "Welcome to Live Studio Tonk Division. Live session has commenced.", time: "09:30 AM", isSystem: true },
     { id: "2", sender: "Instructor (Hari Ram Gurjar)", text: "Good morning scholars. Today focus is Mewar historical milestones.", time: "09:32 AM", isSystem: false },
     { id: "3", sender: "Sunita Choudhary (RAS Topper)", text: "I did practice test-2. The explanations on Phad painting was extremely useful sir!", time: "09:33 AM", isSystem: false }
   ]);
@@ -76,7 +76,7 @@ export default function PageEClassroom({
               <ArrowLeft className="h-4 w-4" /> STUDENT DESK
             </button>
             <h1 className="text-xl sm:text-2xl font-black text-white flex items-center gap-2">
-              <Video className="h-6 w-6 text-[#F59E0B] animate-pulse" /> Live Jaipur Classroom Feed
+              <Video className="h-6 w-6 text-[#F59E0B] animate-pulse" /> Live Tonk Classroom Feed
             </h1>
           </div>
 

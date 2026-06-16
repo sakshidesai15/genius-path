@@ -19,7 +19,7 @@ export default function PageAnnouncements() {
       tag: "NEW BATCH COMMENCEMENT",
       title: "RAS Foundations (Pre + Mains) Offline/Online Hybrid batch starts June 18, 2026",
       date: "June 07, 2026",
-      desc: "Limited offline seats in Jaipur campus. Registrations open synchronously on Student dashboards. First 50 students score a 15% discount fee deduction.",
+      desc: "Limited offline seats in Tonk campus. Registrations open synchronously on Student dashboards. First 50 students score a 15% discount fee deduction.",
       isCrucial: true
     },
     {
@@ -35,7 +35,7 @@ export default function PageAnnouncements() {
       tag: "SCHOLARSHIP ANNOUNCEMENT",
       title: "Rajasthan Merit scholarship challenge scheduled on June 15, 2026",
       date: "June 01, 2026",
-      desc: "Take our simulated offline test at Jaipur bypass campus. 10 toppers earn complete free hostel boardings and 100% tuition coverage for full RAS foundations.",
+      desc: "Take our simulated offline test at Tonk bypass campus. 10 toppers earn complete free hostel boardings and 100% tuition coverage for full RAS foundations.",
       isCrucial: true
     },
     {

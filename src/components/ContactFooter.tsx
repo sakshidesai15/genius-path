@@ -1,7 +1,7 @@
 import React from "react";
-import { 
-  Mail, Phone, MapPin, Facebook, Twitter, 
-  Youtube, Clock, CheckCircle2, Send 
+import {
+  Mail, Phone, MapPin, Facebook, Twitter,
+  Youtube, Clock, CheckCircle2, Send
 } from "lucide-react";
 import BrandMark from "./BrandMark";
 
@@ -48,11 +48,11 @@ export default function ContactFooter() {
   return (
     <footer id="contact" className="bg-[#0F172A] border-t-2 border-[#F59E0B]/25 pt-20 pb-12 overflow-hidden text-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-16">
-        
-        {/* Upper Column: Map/Jaipur address details + Quick query feedback form */}
+
+        {/* Upper Column: Map/Tonk address details + Quick query feedback form */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          
-          {/* Logo & Jaipur Contact details */}
+
+          {/* Logo & Tonk Contact details */}
           <div className="lg:col-span-4 space-y-6">
             <div className="flex items-center space-x-3">
               <BrandMark size="sm" />
@@ -68,19 +68,19 @@ export default function ContactFooter() {
             {/* Micro Details list card */}
             <div className="p-5 rounded-2xl bg-slate-950/40 border border-slate-800 space-y-4">
               <p className="text-xs font-mono font-bold uppercase text-[#F59E0B]">📍 HEADQUARTERS &amp; SUPPORT</p>
-              
+
               <div className="space-y-3 text-xs sm:text-sm text-slate-300">
                 <div className="flex items-start gap-2.5">
                   <MapPin className="h-4 w-4 text-[#F59E0B] shrink-0 mt-0.5" />
-                  <span>3rd Floor, Topper Tower, Lal Kothi Petrol Pump, Tonk Road, Jaipur, Rajasthan - 302015</span>
+                  <span>Near DEO office, Tonk, Rajasthan - 304001</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Phone className="h-4 w-4 text-emerald-400 shrink-0" />
-                  <span>+91 94140 XXXXX / 0141-274XXXX</span>
+                  <span>+91 7340009420</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Mail className="h-4 w-4 text-sky-450 shrink-0" />
-                  <span>support@geniuspath.com</span>
+                  <span>Officialgeniuspath@gmail.com</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Clock className="h-4 w-4 text-teal-400 shrink-0" />
@@ -96,7 +96,7 @@ export default function ContactFooter() {
               Instant Question? Leave a Message
             </h4>
             <p className="text-xs text-slate-300">
-              Need counsel on RAS subject options or Patwari age eligibility? Type below and our Jaipur team will respond via phone call.
+              Need counsel on RAS subject options or Patwari age eligibility? Type below and our Tonk team will respond via phone call.
             </p>
 
             {feedbackSent && (
@@ -138,7 +138,7 @@ export default function ContactFooter() {
                 id="btn-footer-feedback"
                 className="w-full py-3 rounded-xl bg-slate-950 text-[#F59E0B] hover:bg-[#F59E0B] hover:text-slate-950 font-display font-semibold text-xs border border-amber-500/25 transition cursor-pointer"
               >
-                Send Request to Jaipur Team
+                Send Request to Tonk Team
               </button>
             </form>
           </div>

@@ -74,7 +74,7 @@ export default function PageDashboard({
               Swayamvar Prep Desk: <span className="text-[#F59E0B] font-extrabold">{studentName}</span>
             </h1>
             <p className="text-blue-105 text-blue-100 text-xs sm:text-sm font-medium font-sans">
-              Jaipur Division Hybrid Student Account • Active Session Code S-GP-{Date.now().toString().slice(-4)}
+              Tonk Division Hybrid Student Account • Active Session Code S-GP-{Date.now().toString().slice(-4)}
             </p>
           </div>
 
@@ -268,7 +268,7 @@ export default function PageDashboard({
           {activeTab === "streams" && (
             <div className="space-y-6">
               <div className="border-b border-slate-100 pb-3">
-                <h3 className="font-extrabold text-slate-900 text-base">Jaipur Live Stream Schedule</h3>
+                <h3 className="font-extrabold text-slate-900 text-base">Tonk Live Stream Schedule</h3>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -279,7 +279,7 @@ export default function PageDashboard({
                   </div>
 
                   <div className="space-y-2">
-                    <span className="text-[9px] font-mono text-slate-400 uppercase font-bold tracking-wider">Class 1 • Live from Jaipur Studio 3</span>
+                    <span className="text-[9px] font-mono text-slate-400 uppercase font-bold tracking-wider">Class 1 • Live from Tonk Studio 3</span>
                     <h4 className="font-extrabold text-slate-900 text-sm sm:text-base leading-tight font-sans">
                       Mains Answer Drafting & Graphics Integration Method
                     </h4>
