@@ -1,8 +1,9 @@
 import React from "react";
 import { 
-  GraduationCap, Mail, Lock, Phone, User, ArrowRight, 
+  Mail, Lock, Phone, User, ArrowRight, 
   ChevronLeft, ShieldCheck, KeyRound, Sparkles, CheckCircle2 
 } from "lucide-react";
+import BrandMark from "./BrandMark";
 
 interface AuthPageProps {
   onAuthSuccess: (name: string, exam: string) => void;
@@ -209,10 +210,7 @@ export default function AuthPage({
         {/* Brand Identity / Logo Header */}
         <div className="text-center space-y-3">
           <div className="flex justify-center">
-            <div className="relative flex items-center justify-center w-14 h-14 rounded-2xl bg-[#0F172A] text-[#F59E0B] shadow-xl shadow-amber-500/10">
-              <GraduationCap className="h-8 w-8 stroke-[2]" />
-              <div className="absolute -inset-0.5 bg-[#F59E0B] rounded-2xl blur opacity-15"></div>
-            </div>
+            <BrandMark size="lg" />
           </div>
           <div>
             <h2 className="text-2xl sm:text-3xl font-display font-black tracking-tight text-[#0F172A]">

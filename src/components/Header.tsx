@@ -1,5 +1,6 @@
 import React from "react";
-import { GraduationCap, LogOut, LayoutDashboard, Menu, X, BellRing, Image } from "lucide-react";
+import { LogOut, LayoutDashboard, Menu, X, BellRing, Image } from "lucide-react";
+import BrandMark from "./BrandMark";
 
 interface HeaderProps {
   currentPath: string;
@@ -36,7 +37,7 @@ export default function Header({
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-[#0F172A] border-b border-slate-800 shadow-md">
+    <header className="sticky top-0 z-50 w-full bg-gradient-to-b from-[#0B1329] via-[#0E1730] to-[#0F172A] border-b border-white/5 shadow-[0_10px_30px_rgba(2,6,23,0.18)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           
@@ -45,10 +46,7 @@ export default function Header({
             onClick={() => handleNavClick("/")}
             className="flex items-center space-x-3 cursor-pointer group"
           >
-            <div className="relative flex items-center justify-center w-11 h-11 rounded-xl bg-gradient-to-br from-amber-400 to-[#F59E0B] shadow-lg shadow-amber-500/10 group-hover:scale-105 transition duration-300">
-              <GraduationCap className="h-6 w-6 text-slate-950 stroke-[2.5]" />
-              <div className="absolute -inset-0.5 bg-[#F59E0B] rounded-xl blur opacity-25 group-hover:opacity-40 transition -z-10 animate-pulse"></div>
-            </div>
+            <BrandMark size="sm" className="group-hover:scale-105 transition duration-300" />
             <div>
               <span className="text-lg sm:text-xl font-display font-black tracking-wider text-white flex items-center gap-1">
                 GENIUS <span className="text-[#F59E0B] font-extrabold">PATH</span>
@@ -155,7 +153,7 @@ export default function Header({
 
       {/* MOBILE DRAWER */}
       {mobileMenuOpen && (
-        <div className="xl:hidden bg-[#0F172A] border-t border-slate-805 border-slate-805 border-slate-800 px-4 py-4 space-y-2 animate-fadeIn max-h-[calc(100vh-5rem)] overflow-y-auto">
+        <div className="xl:hidden bg-[#0F172A] border-t border-white/5 px-4 py-4 space-y-2 animate-fadeIn max-h-[calc(100vh-5rem)] overflow-y-auto">
           {navItems.map((item) => {
             const isActive = currentPath === item.path;
             return (

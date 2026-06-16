@@ -1,5 +1,6 @@
 import React from "react";
-import { GraduationCap, User, Phone, Mail, Lock, ShieldCheck, ArrowRight } from "lucide-react";
+import { User, Phone, Mail, Lock, ShieldCheck, ArrowRight } from "lucide-react";
+import BrandMark from "./BrandMark";
 
 interface PageRegisterProps {
   onRegisterSuccess: (studentName: string) => void;
@@ -62,7 +63,7 @@ export default function PageRegister({
             onClick={() => onNavigate("/")}
             className="inline-flex items-center gap-2 px-3 py-1 bg-slate-900 border border-slate-800 rounded-full text-[10px] font-mono text-amber-400 font-bold uppercase cursor-pointer"
           >
-            <GraduationCap className="h-4 w-4 text-[#D4AF37]" /> GENIUS PATH ACADEMY
+            <BrandMark size="sm" className="h-5 w-5 rounded-full ring-0 shadow-none" /> GENIUS PATH ACADEMY
           </div>
           <h2 className="text-2xl font-black text-white">Draft Your Officer Journey</h2>
           <p className="text-xs text-slate-400 max-w-sm mx-auto font-medium">

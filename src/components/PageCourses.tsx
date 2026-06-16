@@ -9,18 +9,18 @@ interface PageCoursesProps {
   onEnroll: (courseId: string) => void;
 }
 
-export default function PageCourses({ 
-  courses, 
-  exams, 
+export default function PageCourses({
+  courses,
+  exams,
   onNavigate,
-  onEnroll 
+  onEnroll
 }: PageCoursesProps) {
   const [searchQuery, setSearchQuery] = React.useState("");
   const [selectedCategory, setSelectedCategory] = React.useState<string>("All");
 
   const categories = [
     "All",
-    "RAS",
+    "RAS PRE",
     "1st Grade",
     "2nd Grade",
     "CET Graduation",
@@ -34,17 +34,17 @@ export default function PageCourses({
   // Map database exams id to simplified menu categories for RPSC/RSMSSB taxonomy
   const filteredCourses = courses.filter((course) => {
     // 1. Filter by search query
-    const matchesSearch = course.title.toLowerCase().includes(searchQuery.toLowerCase()) || 
-                          course.faculty.toLowerCase().includes(searchQuery.toLowerCase());
-    
+    const matchesSearch = course.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      course.faculty.toLowerCase().includes(searchQuery.toLowerCase());
+
     // 2. Filter by category click
     if (selectedCategory === "All") return matchesSearch;
-    
+
     // Map course.examId matching checks
     const examKeyword = selectedCategory.toLowerCase();
-    
+
     let matchesCategory = false;
-    if (examKeyword === "ras") {
+    if (examKeyword === "ras pre") {
       matchesCategory = course.examId === "ras";
     } else if (examKeyword === "1st grade") {
       matchesCategory = course.examId === "rpsc-1st-grade" || course.examId === "school-lecturer";
@@ -72,7 +72,7 @@ export default function PageCourses({
       {/* Top Banner section - Royal Blue Gradient */}
       <section className="bg-gradient-to-r from-blue-850 via-[#1E40AF] to-blue-700 py-16 px-4 md:px-8 text-white text-center relative overflow-hidden rounded-b-[2rem] shadow-md">
         <div className="absolute top-0 right-10 w-96 h-96 bg-white/5 rounded-full blur-[90px] pointer-events-none" />
-        
+
         <div className="max-w-4xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/10 border border-white/20 rounded text-xs text-amber-300 font-mono tracking-widest uppercase font-bold">
             <Sparkles className="h-3 w-3 text-[#F59E0B]" /> State Certified Pedagogy
@@ -111,11 +111,10 @@ export default function PageCourses({
                 <button
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
-                  className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition border cursor-pointer ${
-                    selectedCategory === cat
+                  className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition border cursor-pointer ${selectedCategory === cat
                       ? "bg-[#1E40AF] border-[#1E40AF] text-white shadow-sm"
                       : "bg-slate-50 border-slate-150 text-slate-600 hover:text-slate-900 hover:bg-slate-100"
-                  }`}
+                    }`}
                 >
                   {cat}
                 </button>
@@ -130,14 +129,14 @@ export default function PageCourses({
         {filteredCourses.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredCourses.map((course) => (
-              <div 
+              <div
                 key={course.id}
                 className="rounded-2xl border border-slate-200 bg-white shadow-sm hover:shadow-md transition-all duration-200 overflow-hidden flex flex-col group"
               >
                 {/* Visual header - Royal Blue */}
                 <div className="p-6 bg-[#1E40AF] text-white relative">
                   <div className="absolute top-0 right-0 w-20 h-20 bg-white/5 rounded-full blur-lg pointer-events-none" />
-                  
+
                   <div className="flex justify-between items-center mb-3">
                     <span className="text-[9px] sm:text-[10px] font-mono tracking-wider text-amber-300 font-extrabold uppercase bg-white/10 px-2.5 py-0.5 rounded">
                       Category: {course.examId.toUpperCase()}

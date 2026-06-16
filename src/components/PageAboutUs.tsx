@@ -4,7 +4,7 @@ import { Award, Compass, Heart, Globe, Play, Sparkles, CheckCircle2, ChevronRigh
 export default function PageAboutUs() {
 
   const milestones = [
-    { year: "2018", title: "The Initial Spark in Jaipur", desc: "D.K. Meena established the first offline answer-writing workshop for RAS aspirants in Jaipur's coaching hub." },
+    { year: "2018", title: "The Initial Spark in Jaipur", desc: "Hari Ram Gurjar established the first offline answer-writing workshop for RAS aspirants in Jaipur's coaching hub." },
     { year: "2021", title: "Going Digital Province-Wide", desc: "Launched remote learning modules to support aspirants in rural Barmer, Jaisalmer, Pali, and Mewar who couldn't relocate." },
     { year: "2024", title: "Record Topper Milestones", desc: "Honored to secure state rank 12 (SDM Sunita) and rank 29 (DYSP Vikram) in the RPSC civil recruitment list." },
     { year: "2026", title: "Smart Hybrid Sync Launch", desc: "Commenced live foundations syncing remote portals with physical smart studios and libraries in Jaipur." }
@@ -12,11 +12,11 @@ export default function PageAboutUs() {
 
   return (
     <div className="bg-[#FAFBFD] min-h-screen pb-20">
-      
+
       {/* HEADER SPECS - Royal Blue Gradient */}
       <section className="bg-gradient-to-r from-blue-805 via-[#1E40AF] to-blue-700 py-16 px-4 md:px-8 text-white text-center relative rounded-b-[2rem] shadow-md border-b-0">
         <div className="absolute top-0 right-10 w-90 h-90 bg-white/5 rounded-full blur-[100px] pointer-events-none" />
-        
+
         <div className="max-w-4xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/10 border border-white/20 rounded text-xs text-white font-mono tracking-widest uppercase font-bold">
             <Sparkles className="h-4 w-4 text-amber-300 animate-pulse" /> The Legacy Foundation

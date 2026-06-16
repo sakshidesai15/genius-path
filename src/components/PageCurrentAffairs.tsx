@@ -1,12 +1,12 @@
 import React from "react";
-import { 
-  FileText, 
-  Download, 
-  CheckCircle, 
-  X, 
+import {
+  FileText,
+  Download,
+  CheckCircle,
+  X,
   HelpCircle,
-  Calendar, 
-  ChevronRight, 
+  Calendar,
+  ChevronRight,
   Star,
   Globe,
   Compass,
@@ -20,11 +20,11 @@ interface PageCurrentAffairsProps {
   mcqs: MCQ[];
 }
 
-export default function PageCurrentAffairs({ 
-  currentAffairs, 
-  mcqs 
+export default function PageCurrentAffairs({
+  currentAffairs,
+  mcqs
 }: PageCurrentAffairsProps) {
-  
+
   const [selectedCategory, setSelectedCategory] = React.useState<string>("All");
   const [answeredMcqs, setAnsweredMcqs] = React.useState<Record<string, number>>({});
   const [downloadingPdf, setDownloadingPdf] = React.useState<string | null>(null);
@@ -59,11 +59,11 @@ export default function PageCurrentAffairs({
 
   return (
     <div className="bg-[#FAFBFD] min-h-screen pb-20">
-      
+
       {/* HEADER SPECS - Royal Blue Gradient */}
       <section className="bg-gradient-to-r from-blue-850 via-[#1E40AF] to-blue-700 py-16 px-4 md:px-8 text-white text-center relative rounded-b-[2rem] shadow-md">
         <div className="absolute top-0 left-10 w-96 h-96 bg-white/5 rounded-full blur-[90px] pointer-events-none" />
-        
+
         <div className="max-w-4xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/15 border border-white/20 rounded text-xs text-white font-mono tracking-widest uppercase font-bold">
             <Globe className="h-4 w-4 text-amber-300 animate-pulse" /> Live Affairs Spectrum
@@ -77,6 +77,36 @@ export default function PageCurrentAffairs({
         </div>
       </section>
 
+      {/* FEATURED PDF DOWNLOAD BANNER */}
+      <section className="max-w-7xl mx-auto px-4 md:px-8 pt-8 -mt-8 relative z-20">
+        <div className="bg-gradient-to-r from-[#1E40AF] to-blue-700 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-lg border border-blue-600/30">
+          <div className="flex items-center gap-4">
+            <div className="h-12 w-12 rounded-xl bg-white/10 flex items-center justify-center shrink-0 border border-white/20">
+              <FileText className="h-6 w-6 text-[#F59E0B]" />
+            </div>
+            <div>
+              <div className="text-[10px] font-mono font-black uppercase tracking-widest text-blue-200 mb-0.5">
+                FREE DOWNLOAD · June 2026 · Info + Q&amp;A
+              </div>
+              <h3 className="text-white font-extrabold text-sm sm:text-base leading-tight">
+                Current Affairs June 2026 — Key Info &amp; Practice Q&amp;A
+              </h3>
+              <p className="text-blue-200 text-xs font-medium mt-0.5">
+                Topic-wise current affairs with explanatory notes and exam-ready Q&amp;A — free for all aspirants
+              </p>
+            </div>
+          </div>
+          <a
+            href="/current-affairs-june-2026.pdf"
+            download="Current_Affairs_June_2026_GeniusPath.pdf"
+            className="shrink-0 flex items-center gap-2 px-5 py-3 bg-[#F59E0B] hover:bg-amber-400 text-slate-950 font-extrabold text-xs rounded-xl transition hover:scale-[1.03] active:scale-95 shadow-md cursor-pointer"
+          >
+            <Download className="h-4 w-4" />
+            Download Free PDF
+          </a>
+        </div>
+      </section>
+
       {/* TABS ROW */}
       <section className="max-w-7xl mx-auto px-4 md:px-8 py-8 -mt-8 relative z-20">
         <div className="bg-white rounded-2xl border border-slate-200 shadow-lg p-4 flex flex-col sm:flex-row gap-3 items-center justify-between">
@@ -85,11 +115,10 @@ export default function PageCurrentAffairs({
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-4 py-2 rounded-xl text-xs font-bold tracking-wide transition border cursor-pointer ${
-                  selectedCategory === cat
-                    ? "bg-[#1E40AF] border-[#1E40AF] text-white shadow-sm"
-                    : "bg-slate-50 border-slate-150 text-slate-600 hover:text-slate-900 hover:bg-slate-155"
-                }`}
+                className={`px-4 py-2 rounded-xl text-xs font-bold tracking-wide transition border cursor-pointer ${selectedCategory === cat
+                  ? "bg-[#1E40AF] border-[#1E40AF] text-white shadow-sm"
+                  : "bg-slate-50 border-slate-150 text-slate-600 hover:text-slate-900 hover:bg-slate-155"
+                  }`}
               >
                 {cat} News
               </button>
@@ -108,7 +137,7 @@ export default function PageCurrentAffairs({
 
       {/* DOUBLE COLUMN PANELS */}
       <section className="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
-        
+
         {/* LEFT COLUMN: AFFAIRS DIARY NEWS */}
         <div className="lg:col-span-7 space-y-8">
           <div className="flex items-center justify-between border-b border-slate-200 pb-3">
@@ -123,12 +152,12 @@ export default function PageCurrentAffairs({
           {filteredAffairs.length > 0 ? (
             <div className="space-y-6">
               {filteredAffairs.map((item) => (
-                <div 
+                <div
                   key={item.id}
                   className="p-6 rounded-2xl bg-white border border-slate-200 hover:shadow-md transition duration-200 space-y-4 relative group overflow-hidden"
                 >
                   <div className="absolute top-0 left-0 w-1.5 bg-[#1E40AF] h-full" />
-                  
+
                   <div className="flex justify-between items-center text-xs">
                     <span className="text-[10px] sm:text-xs font-mono font-bold uppercase tracking-widest text-[#1E40AF] bg-blue-50 border border-blue-100 px-2.5 py-0.5 rounded">
                       {item.category}
@@ -219,10 +248,10 @@ export default function PageCurrentAffairs({
                   <div className="space-y-2">
                     {mcq.options.map((option, oIdx) => {
                       let optionStyle = "border-slate-200 hover:bg-slate-50 bg-white text-slate-700";
-                      
+
                       if (isAnswered) {
                         if (oIdx === mcq.correctOptionIndex) {
-                           optionStyle = "bg-emerald-50 border-emerald-300 text-emerald-800 font-bold";
+                          optionStyle = "bg-emerald-50 border-emerald-300 text-emerald-800 font-bold";
                         } else if (selectedOption === oIdx) {
                           optionStyle = "bg-rose-55 bg-rose-50 border-rose-300 text-rose-800 font-bold";
                         } else {
@@ -241,7 +270,7 @@ export default function PageCurrentAffairs({
                             {String.fromCharCode(65 + oIdx)}
                           </span>
                           <span className="flex-1">{option}</span>
-                          
+
                           {isAnswered && oIdx === mcq.correctOptionIndex && (
                             <CheckCircle className="h-4 w-4 text-emerald-600 shrink-0 ml-2" />
                           )}

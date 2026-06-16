@@ -1,15 +1,15 @@
 import React from "react";
-import { 
-  BookOpen, 
-  Clock, 
-  TrendingUp, 
-  Play, 
-  HelpCircle, 
+import {
+  BookOpen,
+  Clock,
+  TrendingUp,
+  Play,
+  HelpCircle,
   Download,
-  Laptop, 
-  FileText, 
-  CheckSquare, 
-  Award, 
+  Laptop,
+  FileText,
+  CheckSquare,
+  Award,
   Sparkles,
   CheckCircle,
   FileSpreadsheet,
@@ -25,11 +25,11 @@ interface PageDashboardProps {
   onLogout: () => void;
 }
 
-export default function PageDashboard({ 
-  studentName, 
-  courses, 
+export default function PageDashboard({
+  studentName,
+  courses,
   onNavigate,
-  onLogout 
+  onLogout
 }: PageDashboardProps) {
 
   const [activeTab, setActiveTab] = React.useState<"prep" | "courses" | "streams">("prep");
@@ -62,7 +62,7 @@ export default function PageDashboard({
 
   return (
     <div className="bg-[#FAFBFD] min-h-screen pb-20 font-sans">
-      
+
       {/* DESK HEADER BAR - Royal Blue Gradient */}
       <section className="bg-gradient-to-r from-blue-850 via-[#1E40AF] to-blue-700 py-12 px-4 md:px-8 text-white relative rounded-b-[2rem] shadow-md border-b-0">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
@@ -80,8 +80,8 @@ export default function PageDashboard({
 
           <div className="flex gap-2 shrink-0">
             <button
-               onClick={() => onNavigate("/e-classroom")}
-               className="px-4 py-2 text-xs font-bold bg-[#F59E0B] hover:bg-amber-500 text-slate-950 font-mono tracking-wide rounded-xl shadow-sm cursor-pointer inline-flex items-center gap-1.5 border-none"
+              onClick={() => onNavigate("/e-classroom")}
+              className="px-4 py-2 text-xs font-bold bg-[#F59E0B] hover:bg-amber-500 text-slate-950 font-mono tracking-wide rounded-xl shadow-sm cursor-pointer inline-flex items-center gap-1.5 border-none"
             >
               <Tv className="h-4 w-4 animate-bounce shrink-0" /> ENTER E-CLASSROOM
             </button>
@@ -100,31 +100,28 @@ export default function PageDashboard({
         <div className="flex border-b border-slate-200">
           <button
             onClick={() => setActiveTab("prep")}
-            className={`py-3 px-5 text-xs sm:text-sm font-bold tracking-wide transition border-b-2 cursor-pointer ${
-              activeTab === "prep"
-                ? "border-[#1E40AF] text-[#1E40AF] font-bold"
-                : "border-transparent text-slate-500 hover:text-slate-800"
-            }`}
+            className={`py-3 px-5 text-xs sm:text-sm font-bold tracking-wide transition border-b-2 cursor-pointer ${activeTab === "prep"
+              ? "border-[#1E40AF] text-[#1E40AF] font-bold"
+              : "border-transparent text-slate-500 hover:text-slate-800"
+              }`}
           >
             My Prep Desk (Checklist)
           </button>
           <button
             onClick={() => setActiveTab("courses")}
-            className={`py-3 px-5 text-xs sm:text-sm font-bold tracking-wide transition border-b-2 cursor-pointer ${
-              activeTab === "courses"
-                ? "border-[#1E40AF] text-[#1E40AF] font-bold"
-                : "border-transparent text-slate-500 hover:text-slate-800"
-            }`}
+            className={`py-3 px-5 text-xs sm:text-sm font-bold tracking-wide transition border-b-2 cursor-pointer ${activeTab === "courses"
+              ? "border-[#1E40AF] text-[#1E40AF] font-bold"
+              : "border-transparent text-slate-500 hover:text-slate-800"
+              }`}
           >
             My Video Courses ({enrolledCourses.length})
           </button>
           <button
             onClick={() => setActiveTab("streams")}
-            className={`py-3 px-5 text-xs sm:text-sm font-bold tracking-wide transition border-b-2 cursor-pointer ${
-              activeTab === "streams"
-                ? "border-[#1E40AF] text-[#1E40AF] font-bold"
-                : "border-transparent text-slate-500 hover:text-slate-800"
-            }`}
+            className={`py-3 px-5 text-xs sm:text-sm font-bold tracking-wide transition border-b-2 cursor-pointer ${activeTab === "streams"
+              ? "border-[#1E40AF] text-[#1E40AF] font-bold"
+              : "border-transparent text-slate-500 hover:text-slate-800"
+              }`}
           >
             Active Weekly Streams
           </button>
@@ -132,11 +129,11 @@ export default function PageDashboard({
 
         {/* TAB WORKSPACE PANEL */}
         <div className="mt-8">
-          
+
           {/* TAB 1: PREP CHECKLISTS */}
           {activeTab === "prep" && (
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-              
+
               {/* Daily Checklist */}
               <div className="lg:col-span-7 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
                 <div className="flex justify-between items-center pb-2 border-b border-slate-100">
@@ -148,16 +145,15 @@ export default function PageDashboard({
 
                 <div className="space-y-3">
                   {syllabusTasks.map((t) => (
-                    <div 
+                    <div
                       key={t.id}
                       onClick={() => toggleTask(t.id)}
-                      className={`p-3.5 rounded-xl border transition flex items-center gap-3 cursor-pointer ${
-                        t.done 
-                          ? "bg-slate-50 border-slate-150 opacity-80" 
-                          : "bg-white border-slate-200 hover:bg-slate-50"
-                      }`}
+                      className={`p-3.5 rounded-xl border transition flex items-center gap-3 cursor-pointer ${t.done
+                        ? "bg-slate-50 border-slate-150 opacity-80"
+                        : "bg-white border-slate-200 hover:bg-slate-50"
+                        }`}
                     >
-                      <input 
+                      <input
                         type="checkbox"
                         checked={t.done}
                         readOnly
@@ -187,7 +183,7 @@ export default function PageDashboard({
                       <span className="text-[#1E40AF] font-bold">12 Days</span>
                     </div>
                   </div>
-                  
+
                   {/* progress visualization line */}
                   <div className="h-2 bg-slate-100 rounded-full overflow-hidden">
                     <div className="h-full bg-gradient-to-r from-blue-500 to-[#1E40AF] w-[42%]" />
@@ -203,7 +199,7 @@ export default function PageDashboard({
             <div className="space-y-6">
               <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                 <h3 className="font-extrabold text-slate-900 text-base">Your Active Subscriptions ({enrolledCourses.length})</h3>
-                <button 
+                <button
                   onClick={() => onNavigate("/courses")}
                   className="text-xs font-bold text-[#1E40AF] hover:underline inline-flex items-center gap-1 cursor-pointer"
                 >
@@ -215,7 +211,7 @@ export default function PageDashboard({
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                   {enrolledCourses.map((c) => (
                     <div key={c.id} className="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between overflow-hidden relative group">
-                      
+
                       <div className="space-y-3">
                         <div className="flex justify-between items-center text-[10px] font-mono">
                           <span className="text-[#1E40AF] font-black uppercase tracking-wider bg-blue-50 px-2 py-0.5 rounded border border-blue-100">{c.examId} CORE</span>
@@ -276,7 +272,7 @@ export default function PageDashboard({
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                
+
                 <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-4 relative flex flex-col justify-between">
                   <div className="absolute top-4 right-4 bg-emerald-50 text-emerald-700 text-[10px] font-mono py-0.5 px-2.5 rounded border border-emerald-200 font-bold tracking-wide">
                     ● ACTIVE STREAM NOW
@@ -287,7 +283,7 @@ export default function PageDashboard({
                     <h4 className="font-extrabold text-slate-900 text-sm sm:text-base leading-tight font-sans">
                       Mains Answer Drafting & Graphics Integration Method
                     </h4>
-                    <p className="text-xs text-slate-505 text-slate-500 leading-normal font-sans font-medium">Instructor: D.K. Meena (Founder) • Live questions welcome during streams!</p>
+                    <p className="text-xs text-slate-505 text-slate-500 leading-normal font-sans font-medium">Instructor: Hari Ram Gurjar (Geography & Polity) • Live questions welcome during streams!</p>
                   </div>
 
                   <button

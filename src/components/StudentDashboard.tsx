@@ -1,9 +1,9 @@
 import React from "react";
-import { 
-  BookOpen, Video, ClipboardList, Download, Calendar, 
-  BarChart3, Award, User, Flame, Play, Clock, CheckCircle, 
-  ChevronRight, ArrowRight, HelpCircle, CheckSquare, RefreshCw, 
-  AwardIcon, UserCheck, ShieldCheck, Mail, Phone, MapPin 
+import {
+  BookOpen, Video, ClipboardList, Download, Calendar,
+  BarChart3, Award, User, Flame, Play, Clock, CheckCircle,
+  ChevronRight, ArrowRight, HelpCircle, CheckSquare, RefreshCw,
+  AwardIcon, UserCheck, ShieldCheck, Mail, Phone, MapPin
 } from "lucide-react";
 import { coursesList, mockTestsList, currentAffairsList, mcqsList } from "../data";
 
@@ -13,14 +13,14 @@ interface StudentDashboardProps {
   onLogout: () => void;
 }
 
-export default function StudentDashboard({ 
-  studentName = "Aspirant", 
+export default function StudentDashboard({
+  studentName = "Aspirant",
   selectedExamId = "ras",
-  onLogout 
+  onLogout
 }: StudentDashboardProps) {
-  
+
   const [activeTab, setActiveTab] = React.useState<"courses" | "live" | "test" | "downloads" | "ca" | "analytics" | "certificates" | "profile">("courses");
-  
+
   // Tab array
   const tabs = [
     { id: "courses", label: "My Courses", icon: BookOpen },
@@ -132,11 +132,11 @@ export default function StudentDashboard({
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8 animate-fadeIn">
-      
+
       {/* Dynamic Header Badge with Selection Statistics */}
       <div className="flex flex-col md:flex-row items-start md:items-center justify-between p-6 rounded-3xl bg-[#0F172A] border border-[#F59E0B]/25 shadow-xl text-white gap-4 relative overflow-hidden">
         <div className="absolute top-[-30px] right-[-30px] w-48 h-48 bg-[#F59E0B]/5 rounded-full filter blur-xl"></div>
-        
+
         <div className="space-y-1 relative z-10">
           <div className="inline-flex items-center space-x-1.5 px-2.5 py-1 rounded bg-amber-500/10 text-[#F59E0B] border border-amber-500/20 text-xs font-mono font-bold uppercase tracking-wider">
             <Flame className="w-3.5 h-3.5 fill-[#F59E0B] stroke-none animate-pulse" /> Live Student Workspace
@@ -161,7 +161,7 @@ export default function StudentDashboard({
 
       {/* Grid wrapper for Workspace tabs navigation & content views */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        
+
         {/* Left column: Quick Tab select list */}
         <div className="lg:col-span-3 bg-white border border-slate-200 rounded-2xl p-4 space-y-1.5 shadow-sm">
           <p className="text-[10px] font-mono font-bold text-slate-400 uppercase tracking-widest px-3.5 mb-2.5">
@@ -181,11 +181,10 @@ export default function StudentDashboard({
                       setActiveTestId(null);
                     }
                   }}
-                  className={`w-full flex items-center space-x-3 px-4 py-3 rounded-xl text-xs sm:text-sm font-sans font-semibold transition-all cursor-pointer ${
-                    isSelected
-                      ? "bg-[#0F172A] text-[#F59E0B] shadow-md shadow-amber-500/5 border-l-4 border-[#F59E0B]"
-                      : "text-slate-650 hover:bg-slate-50 hover:text-[#0F172A]"
-                  }`}
+                  className={`w-full flex items-center space-x-3 px-4 py-3 rounded-xl text-xs sm:text-sm font-sans font-semibold transition-all cursor-pointer ${isSelected
+                    ? "bg-[#0F172A] text-[#F59E0B] shadow-md shadow-amber-500/5 border-l-4 border-[#F59E0B]"
+                    : "text-slate-650 hover:bg-slate-50 hover:text-[#0F172A]"
+                    }`}
                 >
                   <Icon className={`h-4.5 w-4.5 shrink-0 ${isSelected ? "text-[#F59E0B]" : "text-slate-400"}`} />
                   <span className="flex-1 text-left">{tab.label}</span>
@@ -220,14 +219,14 @@ export default function StudentDashboard({
                           <span className="w-2 h-2 rounded bg-emerald-500 inline-block animate-ping"></span> Active
                         </span>
                       </div>
-                      
+
                       <h4 className="text-base font-display font-extrabold text-[#0F172A]">
                         {course.title}
                       </h4>
                       <p className="text-xs text-slate-500">
                         Lead Instructor: <span className="text-[#0F172A] font-bold">{course.faculty}</span>
                       </p>
-                      
+
                       {/* Interactive Syllabus Checklist bullets */}
                       <ul className="space-y-1.5 pt-2">
                         {course.features.slice(0, 3).map((feat, idx) => (
@@ -243,7 +242,7 @@ export default function StudentDashboard({
                       <span className="text-xs font-mono text-slate-400">
                         {course.lessonsCount} Total Lectures Completed
                       </span>
-                      <button 
+                      <button
                         onClick={() => {
                           setActiveTab("live");
                           setIsPlayingLecture(true);
@@ -279,7 +278,7 @@ export default function StudentDashboard({
                     </h4>
                   </div>
                   <span className="text-xs font-mono text-slate-500">
-                    Host: <span className="font-bold text-[#F59E0B]">D.K. Meena (Ex-RPS)</span>
+                    Host: <span className="font-bold text-[#F59E0B]">Hari Ram Gurjar (Geography & Polity)</span>
                   </span>
                 </div>
 
@@ -330,7 +329,7 @@ export default function StudentDashboard({
                           <span className="flex items-center gap-1">
                             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Streaming 128kbps Standard
                           </span>
-                          <button 
+                          <button
                             onClick={() => setIsPlayingLecture(false)}
                             className="text-rose-450 font-bold hover:underline"
                           >
@@ -421,7 +420,7 @@ export default function StudentDashboard({
               ) : (
                 /* Live Interactive Mock Test Exam Room */
                 <div className="bg-white border-2 border-[#F59E0B]/30 rounded-3xl p-6 shadow-xl space-y-6 animate-fadeIn">
-                  
+
                   {/* Test State Headers */}
                   <div className="flex justify-between items-center border-b pb-4">
                     <div>
@@ -430,8 +429,8 @@ export default function StudentDashboard({
                       </h4>
                       <p className="text-xs text-slate-400">Simulated true timer clock operational.</p>
                     </div>
-                    
-                    <button 
+
+                    <button
                       onClick={() => setActiveTestId(null)}
                       className="text-xs text-slate-500 hover:text-[#0F172A] underline"
                     >
@@ -456,7 +455,7 @@ export default function StudentDashboard({
                         {testQuestions[currentTestQIdx].options.map((option: string, oIdx: number) => {
                           const isSelected = selectedAnswers[currentTestQIdx] === oIdx;
                           let btnStyle = "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100";
-                          
+
                           if (isSelected) {
                             btnStyle = "bg-slate-950 border-[#F59E0B] text-white";
                           }
@@ -478,9 +477,8 @@ export default function StudentDashboard({
                               disabled={testSubmitted}
                               className={`w-full text-left p-3.5 rounded-xl border transition text-xs sm:text-sm flex items-center gap-3 font-sans ${btnStyle}`}
                             >
-                              <span className={`w-6 h-6 rounded-full border flex items-center justify-center font-mono text-xs ${
-                                isSelected ? "bg-[#F59E0B] text-slate-950 border-transparent font-bold" : "bg-white"
-                              }`}>
+                              <span className={`w-6 h-6 rounded-full border flex items-center justify-center font-mono text-xs ${isSelected ? "bg-[#F59E0B] text-slate-950 border-transparent font-bold" : "bg-white"
+                                }`}>
                                 {String.fromCharCode(65 + oIdx)}
                               </span>
                               <span>{option}</span>
@@ -639,7 +637,7 @@ export default function StudentDashboard({
                     </div>
                     <h4 className="text-base font-display font-extrabold text-[#0F172A]">{news.title}</h4>
                     <p className="text-xs sm:text-sm text-slate-600 font-sans font-light leading-relaxed">{news.content}</p>
-                    
+
                     <div className="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-1.5">
                       <p className="text-[10px] uppercase font-mono font-bold text-[#F59E0B]">📌 Syllabus Target Focal Points:</p>
                       <ul className="space-y-1">
@@ -687,7 +685,7 @@ export default function StudentDashboard({
 
                 <div className="space-y-4">
                   <h4 className="text-xs font-mono font-bold text-slate-400 uppercase tracking-wider">✏️ TOPIC PREPARATION INDICES</h4>
-                  
+
                   <div className="space-y-3">
                     <div className="space-y-1">
                       <div className="flex justify-between text-xs font-mono font-bold">
@@ -738,28 +736,28 @@ export default function StudentDashboard({
                 <div className="absolute top-0 right-0 w-24 h-24 border-t-4 border-r-4 border-[#F59E0B]"></div>
                 <div className="absolute bottom-0 left-0 w-24 h-24 border-b-4 border-l-4 border-[#F59E0B]"></div>
                 <div className="absolute bottom-0 right-0 w-24 h-24 border-b-4 border-r-4 border-[#F59E0B]"></div>
-                
+
                 <div className="space-y-3 select-none">
                   <div className="flex justify-center">
                     <Award className="h-16 w-16 text-[#F59E0B] stroke-[1.5] animate-bounce" />
                   </div>
-                  
+
                   <span className="text-xs font-mono font-bold text-[#F59E0B] tracking-wider uppercase">
                     GENIUS PATH EDUCATION COUNCIL
                   </span>
-                  
+
                   <h3 className="text-2xl font-display font-black text-[#0F172A] tracking-wider uppercase">
                     Certificate of Excellence Merit
                   </h3>
-                  
+
                   <p className="text-xs font-mono text-slate-450 italic">
                     Awarded on 7 June 2026 to
                   </p>
-                  
+
                   <h4 className="text-2xl font-display font-black text-[#F59E0B] underline tracking-wide py-2">
                     {studentName || "Aspirant Name"}
                   </h4>
-                  
+
                   <p className="text-xs text-slate-650 max-w-md mx-auto leading-relaxed">
                     For successfully clearing the **RAS Complete Foundation Milestone Assessment** with an elite scoring tier of **88.5%** accuracy, verified by standard state educational curriculum monitors.
                   </p>

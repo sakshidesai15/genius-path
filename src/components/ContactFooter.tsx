@@ -1,8 +1,9 @@
 import React from "react";
 import { 
   Mail, Phone, MapPin, Facebook, Twitter, 
-  Youtube, GraduationCap, Clock, CheckCircle2, Send 
+  Youtube, Clock, CheckCircle2, Send 
 } from "lucide-react";
+import BrandMark from "./BrandMark";
 
 export default function ContactFooter() {
   const [newsletterEmail, setNewsletterEmail] = React.useState("");
@@ -54,9 +55,7 @@ export default function ContactFooter() {
           {/* Logo & Jaipur Contact details */}
           <div className="lg:col-span-4 space-y-6">
             <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 rounded-xl bg-[#F59E0B] flex items-center justify-center shadow-lg shadow-amber-500/10">
-                <GraduationCap className="h-6 w-6 text-slate-950 stroke-[2.5]" />
-              </div>
+              <BrandMark size="sm" />
               <span className="text-xl font-display font-bold tracking-wider text-white">
                 GENIUS <span className="text-[#F59E0B] font-extrabold">PATH</span>
               </span>

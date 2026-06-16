@@ -1,13 +1,13 @@
 import React from "react";
-import { 
-  BookOpen, 
-  ArrowRight, 
-  Trophy, 
-  Star, 
-  Users, 
-  Award, 
-  ChevronRight, 
-  Clock, 
+import {
+  BookOpen,
+  ArrowRight,
+  Trophy,
+  Star,
+  Users,
+  Award,
+  ChevronRight,
+  Clock,
   Calendar,
   Sparkles,
   ShieldCheck,
@@ -24,17 +24,17 @@ interface PageHomeProps {
   onEnrollCourse: (courseId: string) => void;
 }
 
-export default function PageHome({ 
-  courses, 
-  currentAffairs, 
-  testimonials, 
+export default function PageHome({
+  courses,
+  currentAffairs,
+  testimonials,
   onNavigate,
   onEnrollCourse
 }: PageHomeProps) {
-  
+
   // Featured top courses (limit 3)
   const featuredCourses = courses.slice(0, 3);
-  
+
   // Recent current affairs items (limit 2)
   const recentAffairs = currentAffairs.slice(0, 2);
 
@@ -103,7 +103,7 @@ export default function PageHome({
             <div className="lg:col-span-5 relative mt-6 lg:mt-0">
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 bg-white p-5 shadow-2xl">
                 <div className="absolute top-0 left-0 w-full h-1.5 bg-[#1E40AF]" />
-                
+
                 {/* Visual badge */}
                 <div className="bg-[#F8FAFC] p-4 rounded-xl border border-slate-100 space-y-3.5">
                   <div className="flex items-center justify-between">
@@ -113,18 +113,18 @@ export default function PageHome({
                       <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
                     </span>
                   </div>
-                  
+
                   <blockquote className="text-sm font-sans italic text-slate-600 leading-relaxed font-medium">
                     "The structure of administrative answers demands precision and context. Genius Path teaches you how to construct answers that capture examiners' maximum points."
                   </blockquote>
-                  
+
                   <div className="flex items-center gap-3">
                     <div className="w-9 h-9 rounded-full bg-blue-50 flex items-center justify-center border border-blue-100 shrink-0">
                       <Award className="h-5 w-5 text-[#1E40AF]" />
                     </div>
                     <div>
-                      <div className="text-xs font-bold text-slate-900">D.K. Meena (Founder)</div>
-                      <div className="text-[10px] text-slate-500 font-mono">Former RPS Officer & Mentor</div>
+                      <div className="text-xs font-bold text-slate-900">Hari Ram Gurjar (Founder)</div>
+                      <div className="text-[10px] text-slate-500 font-mono">Senior Teacher — Geography & Indian Polity</div>
                     </div>
                   </div>
                 </div>
@@ -174,7 +174,7 @@ export default function PageHome({
                 Our learning blueprint is designed alongside State Rank 12 (SDM Sunita) and Rank 29 (DYSP Vikram), addressing exact conceptual blindspots.
               </p>
             </div>
-            
+
             <div className="p-8 rounded-2xl bg-[#F8FAFC] border border-slate-100 space-y-4 shadow-xs hover:shadow-md transition">
               <div className="w-12 h-12 rounded-xl bg-amber-50 border border-amber-100 flex items-center justify-center">
                 <ShieldCheck className="h-6 w-6 text-[#F59E0B]" />
@@ -203,7 +203,7 @@ export default function PageHome({
         <div className="absolute top-1/2 left-0 w-80 h-80 bg-blue-550/5 rounded-full blur-[90px] pointer-events-none" />
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            
+
             <div className="lg:col-span-12 text-center space-y-4 max-w-3xl mx-auto mb-12">
               <h2 className="text-xs font-mono font-bold tracking-widest text-[#1E40AF] uppercase">Ultimate Quality</h2>
               <p className="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900">Why Genius Path Is Unmatched</p>
@@ -246,7 +246,7 @@ export default function PageHome({
               <div className="p-8 rounded-2xl bg-white border border-slate-200/80 text-center space-y-6 shadow-md relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-20 h-20 bg-blue-400/5 rounded-full blur-xl" />
                 <h4 className="font-mono text-xs uppercase tracking-widest text-[#1E40AF] font-bold">The Hard Statistics</h4>
-                
+
                 <div className="grid grid-cols-2 gap-6 pt-4">
                   <div className="p-4 rounded-xl bg-[#F8FAFC] border border-slate-100">
                     <div className="text-3xl font-black text-[#1E40AF]">94%</div>
@@ -267,7 +267,7 @@ export default function PageHome({
                 </div>
 
                 <div className="pt-2">
-                  <button 
+                  <button
                     onClick={() => onNavigate("/about-us")}
                     className="inline-flex items-center gap-2 text-xs font-mono font-bold text-[#1E40AF] hover:text-blue-700 transition cursor-pointer"
                   >
@@ -302,7 +302,7 @@ export default function PageHome({
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {featuredCourses.map((course) => (
-              <div 
+              <div
                 key={course.id}
                 className="rounded-2xl border border-slate-150 bg-white shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden flex flex-col group h-full"
               >
@@ -344,7 +344,7 @@ export default function PageHome({
                       <p className="text-xs font-mono font-bold text-slate-400 mb-2 uppercase tracking-wider">Features included:</p>
                       <ul className="space-y-1.5">
                         {course.features.slice(0, 3).map((feat, i) => (
-                           <li key={i} className="text-xs text-slate-600 flex items-start gap-1.5 leading-relaxed font-medium">
+                          <li key={i} className="text-xs text-slate-600 flex items-start gap-1.5 leading-relaxed font-medium">
                             <CheckCircle2 className="w-3.5 h-3.5 text-[#1E40AF] shrink-0 mt-0.5" />
                             <span>{feat}</span>
                           </li>
@@ -377,7 +377,7 @@ export default function PageHome({
       <section className="py-20 px-4 md:px-8 bg-[#F8FAFC] border-t border-slate-200/50">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            
+
             <div className="lg:col-span-5 space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 bg-blue-50 border border-blue-105 border-blue-105 border-blue-200 text-xs text-[#1E40AF] font-mono tracking-widest uppercase rounded font-bold">
                 Daily Spectrum
@@ -386,7 +386,7 @@ export default function PageHome({
               <p className="text-slate-600 text-sm leading-relaxed">
                 Stay razor-sharp for RPSC & RSMSSB exams. Get immediate access to Rajasthan-specific directives, PIB summaries, and national developments compiled daily.
               </p>
-              
+
               <div className="space-y-4">
                 <div className="flex gap-3 items-start">
                   <div className="p-1.5 rounded bg-blue-100 text-[#1E40AF] mt-1 shrink-0">
@@ -419,7 +419,7 @@ export default function PageHome({
             <div className="lg:col-span-7 space-y-6">
               <h4 className="font-mono text-[10px] uppercase tracking-widest text-[#1E40AF] font-bold">LATEST BULLETIN BLOCKS</h4>
               {recentAffairs.map((item) => (
-                <div 
+                <div
                   key={item.id}
                   className="p-6 rounded-2xl border border-slate-200 bg-white hover:border-blue-300 transition duration-200 cursor-pointer space-y-3 shadow-sm"
                   onClick={() => onNavigate("/current-affairs")}
@@ -463,8 +463,8 @@ export default function PageHome({
               <div key={t.id} className="p-6 rounded-2xl bg-[#F8FAFC] border border-slate-150 text-center space-y-4 hover:shadow-lg transition-all duration-300 relative group overflow-hidden">
                 <div className="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-[#F59E0B] to-amber-500" />
                 <div className="relative inline-block mt-2">
-                  <img 
-                    src={t.image} 
+                  <img
+                    src={t.image}
                     alt={t.name}
                     referrerPolicy="no-referrer"
                     className="w-20 h-20 rounded-full mx-auto object-cover border-4 border-white shadow-md group-hover:scale-105 transition"
@@ -473,7 +473,7 @@ export default function PageHome({
                     <Trophy className="h-3 w-3" />
                   </span>
                 </div>
-                
+
                 <div>
                   <h4 className="font-extrabold text-slate-900 text-sm sm:text-base leading-tight font-sans">{t.name}</h4>
                   <div className="inline-flex mt-1.5 px-2.5 py-0.5 rounded-full bg-amber-50 text-[#D97706] font-mono text-[9px] sm:text-[10px] font-bold uppercase border border-amber-250">
@@ -511,17 +511,17 @@ export default function PageHome({
         <div className="max-w-7xl mx-auto rounded-3xl bg-gradient-to-br from-[#1E40AF] via-[#102a7c] to-blue-900 p-8 sm:p-12 md:p-16 text-center text-white relative overflow-hidden shadow-2xl border-t-8 border-[#F59E0B]">
           <div className="absolute top-0 right-1/4 w-96 h-96 bg-white/5 rounded-full blur-[110px] pointer-events-none" />
           <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-[#F59E0B]/5 rounded-full blur-[110px] pointer-events-none" />
-          
+
           <div className="max-w-3xl mx-auto space-y-6 relative z-10 text-center">
             <span className="text-[10px] text-slate-950 font-mono tracking-widest font-black uppercase bg-[#F59E0B] px-3 py-1 rounded">
               LIMITED VACANCIES AVAILABLE
             </span>
-            
+
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight">
               Ready To Draft Your Name In <br />
               The State Gazette?
             </h2>
-            
+
             <p className="text-blue-105 text-blue-100 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
               Reserve your seat in our Live Integrated Foundation Batch today. Claim comprehensive descriptive worksheets, weekly mocks, and physical book packages delivered to your home.
             </p>

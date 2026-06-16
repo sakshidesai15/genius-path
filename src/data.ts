@@ -4,7 +4,7 @@ export const examsList: ExamItem[] = [
   // RPSC Exams
   {
     id: "ras",
-    name: "RAS (Rajasthan Administrative Services)",
+    name: "RAS PRE (Rajasthan Administrative Services)",
     category: "RPSC",
     description: "The premier civil service exam of Rajasthan for administrative, police, and revenue accounts positions.",
     syllabus: ["Rajasthan History & Culture", "Indian & Rajasthan Geography", "Polity & Economy", "Science & Tech", "Reasoning & Mental Ability"],
@@ -47,7 +47,7 @@ export const examsList: ExamItem[] = [
     duration: "2 Papers",
     totalMarks: 450
   },
-  
+
   // RSMSSB Exams
   {
     id: "cet-graduation",
@@ -119,7 +119,7 @@ export const coursesList: Course[] = [
     id: "c-ras-pre-mains",
     title: "RAS Target Batch (Prelims + Mains Complete)",
     examId: "ras",
-    faculty: "D.K. Meena (Ex-RPS) & Team",
+    faculty: "Hari Ram Gurjar (Senior Mentor)",
     duration: "12 Months",
     lessonsCount: 480,
     price: 4999,
@@ -132,7 +132,7 @@ export const coursesList: Course[] = [
     id: "c-rpsc-1st",
     title: "School Lecturer Paper I (General GK & School Management)",
     examId: "rpsc-1st-grade",
-    faculty: "Dr. Sanjay Sharma & Prof. S. Sen",
+    faculty: "Hari Ram Gurjar (Senior Mentor)",
     duration: "6 Months",
     lessonsCount: 220,
     price: 2499,
@@ -144,7 +144,7 @@ export const coursesList: Course[] = [
     id: "c-rpsc-2nd",
     title: "RPSC 2nd Grade Paper I Master Course",
     examId: "rpsc-2nd-grade",
-    faculty: "RP Gaur Sir & Laxman Singh",
+    faculty: "Hari Ram Gurjar (Senior Mentor)",
     duration: "5 Months",
     lessonsCount: 190,
     price: 1999,
@@ -156,7 +156,7 @@ export const coursesList: Course[] = [
     id: "c-cet-grad",
     title: "RSMSSB CET (Graduation Level) Complete Shield Batch",
     examId: "cet-graduation",
-    faculty: "Er. Mahendra Choudhary & GK Team",
+    faculty: "Hari Ram Gurjar (Senior Mentor)",
     duration: "6 Months",
     lessonsCount: 280,
     price: 1599,
@@ -169,7 +169,7 @@ export const coursesList: Course[] = [
     id: "c-patwari-victory",
     title: "Patwari Blueprint Victory Course",
     examId: "patwari",
-    faculty: "Satyaveer Singh & Suresh Vyas",
+    faculty: "Hari Ram Gurjar (Senior Mentor)",
     duration: "4 Months",
     lessonsCount: 170,
     price: 1299,

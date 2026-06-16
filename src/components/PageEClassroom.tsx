@@ -1,11 +1,11 @@
 import React from "react";
-import { 
-  Tv, 
-  ArrowLeft, 
-  MessageCircle, 
-  Users, 
-  Send, 
-  Sparkles, 
+import {
+  Tv,
+  ArrowLeft,
+  MessageCircle,
+  Users,
+  Send,
+  Sparkles,
   FileCheck,
   Award,
   Video,
@@ -19,15 +19,15 @@ interface PageEClassroomProps {
   studentName: string;
 }
 
-export default function PageEClassroom({ 
-  onNavigate, 
-  studentName 
+export default function PageEClassroom({
+  onNavigate,
+  studentName
 }: PageEClassroomProps) {
 
   const [doubtText, setDoubtText] = React.useState("");
   const [messages, setMessages] = React.useState([
     { id: "1", sender: "Administrator", text: "Welcome to Live Studio Jaipur Division. Live session has commenced.", time: "09:30 AM", isSystem: true },
-    { id: "2", sender: "Instructor (D.K. Meena)", text: "Good morning scholars. Today focus is Mewar historical milestones.", time: "09:32 AM", isSystem: false },
+    { id: "2", sender: "Instructor (Hari Ram Gurjar)", text: "Good morning scholars. Today focus is Mewar historical milestones.", time: "09:32 AM", isSystem: false },
     { id: "3", sender: "Sunita Choudhary (RAS Topper)", text: "I did practice test-2. The explanations on Phad painting was extremely useful sir!", time: "09:33 AM", isSystem: false }
   ]);
 
@@ -53,7 +53,7 @@ export default function PageEClassroom({
     setTimeout(() => {
       const respMsg = {
         id: "resp-" + Date.now(),
-        sender: "Instructor (D.K. Meena)",
+        sender: "Instructor (Hari Ram Gurjar)",
         text: `Excellent inquiry, ${studentName || "scholar"}! Refer to PDF page 14: Mewar feudal decentralization boundaries to understand this core concept. We will discuss it synchronously in 5 mins.`,
         time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
         isSystem: false
@@ -64,12 +64,12 @@ export default function PageEClassroom({
 
   return (
     <div className="bg-[#FAFBFD] min-h-screen pb-20 font-sans">
-      
+
       {/* HEADER SPECS - Royal Blue Gradient */}
       <section className="bg-gradient-to-r from-blue-850 via-[#1E40AF] to-blue-700 py-10 px-4 md:px-8 text-white relative rounded-b-[2rem] shadow-md border-b-0">
         <div className="max-w-7xl mx-auto flex justify-between items-center flex-wrap gap-4">
           <div className="space-y-1.5">
-            <button 
+            <button
               onClick={() => onNavigate("/dashboard")}
               className="inline-flex items-center gap-1.5 text-xs font-mono text-amber-300 hover:text-amber-200 transition cursor-pointer font-bold uppercase tracking-wide bg-none border-none"
             >
@@ -88,14 +88,14 @@ export default function PageEClassroom({
 
       {/* CLASSROOM CONSOLE SPACES */}
       <section className="max-w-7xl mx-auto px-4 md:px-8 py-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
-        
+
         {/* LEFT COLUMN: LIVE STREAM VIDEO FRAME & WHITEBOARD */}
         <div className="lg:col-span-8 space-y-6">
           <div className="bg-slate-950 rounded-2xl overflow-hidden border border-slate-900 shadow-2xl relative">
-            
+
             {/* Simulation Player Box */}
             <div className="aspect-video bg-slate-900 flex flex-col items-center justify-center relative select-none">
-              
+
               {activeBoard ? (
                 // Simulated Whiteboard Mode Content Pages
                 <div className="absolute inset-0 bg-stone-900 p-6 flex flex-col justify-between text-stone-200 font-mono text-xs">
@@ -119,7 +119,7 @@ export default function PageEClassroom({
                 // Camera Feed Mode Play/Video Mock
                 <>
                   <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-slate-900 via-slate-950 to-[#030712] opacity-80" />
-                  
+
                   {playingVideo ? (
                     <div className="text-center space-y-4 relative z-10 animate-pulse p-4">
                       <div className="w-16 h-16 rounded-full bg-blue-500/10 flex items-center justify-center mx-auto border border-[#1E40AF]/40 shadow-xl shadow-blue-500/10">
@@ -156,11 +156,10 @@ export default function PageEClassroom({
                 </button>
                 <button
                   onClick={() => setActiveBoard(!activeBoard)}
-                  className={`px-3.5 py-1.5 rounded font-bold transition cursor-pointer border ${
-                    activeBoard 
-                      ? "bg-[#F59E0B] border-none text-slate-950" 
-                      : "bg-slate-900 hover:bg-slate-800 border-slate-800 text-slate-300"
-                  }`}
+                  className={`px-3.5 py-1.5 rounded font-bold transition cursor-pointer border ${activeBoard
+                    ? "bg-[#F59E0B] border-none text-slate-950"
+                    : "bg-slate-900 hover:bg-slate-800 border-slate-800 text-slate-300"
+                    }`}
                 >
                   {activeBoard ? "CAMS FEED" : "WHITEBOARD SUMMARY"}
                 </button>
@@ -184,7 +183,7 @@ export default function PageEClassroom({
 
         {/* RIGHT COLUMN: INTERACTIVE DOUBTS CHAT */}
         <div className="lg:col-span-4 flex flex-col justify-between h-[520px] bg-white rounded-2xl border border-slate-200 shadow-xl overflow-hidden relative">
-          
+
           {/* Box Header - Royal Blue */}
           <div className="p-4 bg-[#1E40AF] text-white border-b border-blue-800 flex justify-between items-center shrink-0">
             <div className="flex items-center gap-2">
@@ -213,11 +212,10 @@ export default function PageEClassroom({
                       </span>
                       <span className="text-slate-400 text-[9px]">{m.time}</span>
                     </div>
-                    <p className={`p-3 rounded-2xl text-xs font-semibold font-sans leading-relaxed ${
-                      m.sender.includes("Instructor") 
-                        ? "bg-amber-50 border border-amber-200 text-slate-900" 
-                        : "bg-white border border-slate-200 text-slate-800 shadow-2xs"
-                    }`}>
+                    <p className={`p-3 rounded-2xl text-xs font-semibold font-sans leading-relaxed ${m.sender.includes("Instructor")
+                      ? "bg-amber-50 border border-amber-200 text-slate-900"
+                      : "bg-white border border-slate-200 text-slate-800 shadow-2xs"
+                      }`}>
                       {m.text}
                     </p>
                   </div>

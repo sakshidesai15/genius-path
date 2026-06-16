@@ -1,5 +1,6 @@
 import React from "react";
-import { X, GraduationCap, ArrowRight, ShieldAlert, Sparkles } from "lucide-react";
+import { X, ArrowRight, ShieldAlert, Sparkles } from "lucide-react";
+import BrandMark from "./BrandMark";
 
 interface LoginModalProps {
   isOpen: boolean;
@@ -51,8 +52,8 @@ export default function LoginModal({ isOpen, onClose, onLoginSuccess }: LoginMod
 
         {/* Modal headers */}
         <div className="text-center space-y-2">
-          <div className="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center mx-auto border border-amber-500/20">
-            <GraduationCap className="h-6 w-6 stroke-[2]" />
+          <div className="mx-auto w-12 h-12">
+            <BrandMark size="md" />
           </div>
           <h3 className="text-xl sm:text-2xl font-display font-black text-white">
             Access Student Space
