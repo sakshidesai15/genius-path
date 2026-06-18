@@ -1,4 +1,4 @@
-import { ExamItem, Course, CurrentAffairsItem, MCQ, Testimonial, MockTest } from "./types";
+import { ExamItem, Course, CurrentAffairsItem, MCQ, Testimonial, MockTest, YouTubeLesson } from "./types";
 
 export const examsList: ExamItem[] = [
   // RPSC Exams
@@ -379,5 +379,32 @@ export const mockTestsList: MockTest[] = [
     questionsCount: 50,
     timeMinutes: 60,
     avgScore: "58.4 / 100"
+  }
+];
+
+export const youtubeLessons: YouTubeLesson[] = [
+  {
+    id: "yt-1",
+    title: "RAS Prelims Strategy: History + Polity Shortcut",
+    description: "Best placed in Live Classes and course demo sections. Replace the URL with your own YouTube upload link.",
+    youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_1",
+    duration: "18 mins",
+    tag: "Strategy"
+  },
+  {
+    id: "yt-2",
+    title: "Rajasthan Geography Revision Map Session",
+    description: "Useful as a study-material companion video for topic-wise learning.",
+    youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_2",
+    duration: "24 mins",
+    tag: "Revision"
+  },
+  {
+    id: "yt-3",
+    title: "Answer Writing Demo for Mains",
+    description: "Ideal for the dashboard and course details pages because it shows how your coaching works.",
+    youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_3",
+    duration: "31 mins",
+    tag: "Mains"
   }
 ];

@@ -5,7 +5,7 @@ import {
   ChevronRight, ArrowRight, HelpCircle, CheckSquare, RefreshCw,
   AwardIcon, UserCheck, ShieldCheck, Mail, Phone, MapPin
 } from "lucide-react";
-import { coursesList, mockTestsList, currentAffairsList, mcqsList } from "../data";
+import { coursesList, mockTestsList, currentAffairsList, mcqsList, youtubeLessons } from "../data";
 
 interface StudentDashboardProps {
   studentName: string;
@@ -160,7 +160,7 @@ export default function StudentDashboard({
       </div>
 
       {/* Grid wrapper for Workspace tabs navigation & content views */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
         {/* Left column: Quick Tab select list */}
         <div className="lg:col-span-3 bg-white border border-slate-200 rounded-2xl p-4 space-y-1.5 shadow-sm">
@@ -368,10 +368,54 @@ export default function StudentDashboard({
                         </div>
                       ))}
                     </div>
-                    <p className="text-[9px] text-slate-400 font-mono italic">
+                  <p className="text-[9px] text-slate-400 font-mono italic">
                       Stream synched. Auto refreshes every 4 seconds.
                     </p>
                   </div>
+                </div>
+              </div>
+
+              <div className="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm space-y-5">
+                <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
+                  <div>
+                    <h4 className="text-base font-display font-black text-[#0F172A]">Creator YouTube Library</h4>
+                    <p className="text-xs text-slate-500 mt-1">
+                      Best place for your own YouTube links: lesson previews, revision clips, and strategy videos.
+                    </p>
+                  </div>
+                  <a
+                    href="https://youtube.com/genius_path_rpsc"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-xs font-mono font-bold text-[#1E40AF] hover:underline"
+                  >
+                    Open channel
+                  </a>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  {youtubeLessons.map((video) => (
+                    <a
+                      key={video.id}
+                      href={video.youtubeUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="group rounded-2xl border border-slate-200 bg-[#F8FAFC] p-4 hover:border-[#1E40AF] hover:shadow-md transition"
+                    >
+                      <div className="flex items-center justify-between gap-3 mb-3">
+                        <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#1E40AF] bg-blue-50 border border-blue-100 px-2 py-0.5 rounded">
+                          {video.tag}
+                        </span>
+                        <span className="text-[10px] font-mono text-slate-400">{video.duration}</span>
+                      </div>
+                      <h5 className="font-extrabold text-slate-900 text-sm leading-snug group-hover:text-[#1E40AF] transition">
+                        {video.title}
+                      </h5>
+                      <p className="text-xs text-slate-600 mt-2 leading-relaxed">
+                        {video.description}
+                      </p>
+                    </a>
+                  ))}
                 </div>
               </div>
             </div>

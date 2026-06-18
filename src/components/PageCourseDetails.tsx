@@ -1,17 +1,18 @@
 import React from "react";
-import { 
-  ArrowLeft, 
-  Clock, 
-  BookOpen, 
-  Award, 
-  Tv, 
-  HelpCircle, 
-  CheckCircle2, 
+import {
+  ArrowLeft,
+  Clock,
+  BookOpen,
+  Award,
+  Tv,
+  HelpCircle,
+  CheckCircle2,
   ExternalLink,
   ChevronDown,
   Star
 } from "lucide-react";
 import { Course } from "../types";
+import { youtubeLessons } from "../data";
 
 interface PageCourseDetailsProps {
   courseId: string;
@@ -261,6 +262,42 @@ export default function PageCourseDetails({
                     >
                       Play Lesson <ExternalLink className="h-3.5 w-3.5" />
                     </button>
+                  </div>
+
+                  <div className="pt-2 border-t border-slate-100">
+                    <div className="flex items-end justify-between gap-3 mb-3">
+                      <div>
+                        <h5 className="font-extrabold text-slate-900 text-sm">Your YouTube Demo Vault</h5>
+                        <p className="text-[11px] text-slate-500 mt-1">
+                          Paste your own lesson links here so they appear as clickable demo lessons.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      {youtubeLessons.slice(0, 2).map((video) => (
+                        <a
+                          key={video.id}
+                          href={video.youtubeUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="rounded-xl border border-slate-200 bg-white p-4 hover:border-[#1E40AF] hover:shadow-sm transition"
+                        >
+                          <div className="flex items-center justify-between gap-3">
+                            <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#1E40AF] bg-blue-50 border border-blue-100 px-2 py-0.5 rounded">
+                              {video.tag}
+                            </span>
+                            <span className="text-[10px] font-mono text-slate-400">{video.duration}</span>
+                          </div>
+                          <h6 className="mt-3 font-bold text-slate-900 text-sm leading-snug">
+                            {video.title}
+                          </h6>
+                          <p className="mt-1 text-xs text-slate-500 leading-relaxed">
+                            {video.description}
+                          </p>
+                        </a>
+                      ))}
+                    </div>
                   </div>
                 </div>
               </div>

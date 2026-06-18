@@ -59,3 +59,12 @@ export interface MockTest {
   timeMinutes: number;
   avgScore: string;
 }
+
+export interface YouTubeLesson {
+  id: string;
+  title: string;
+  description: string;
+  youtubeUrl: string;
+  duration: string;
+  tag: string;
+}
