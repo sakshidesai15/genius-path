@@ -32,9 +32,9 @@ export default function FounderProfile() {
       color: "from-emerald-500/20 to-teal-500/10 border-emerald-500/20"
     },
     {
-      label: "Professional Mentorship",
-      detail: "7+ Years of professional RPSC & RSMSSB Exams training & expert lecture delivery across districts",
-      year: "7+ Years",
+      label: "Professional Teaching",
+      detail: "6+ Years of professional RPSC & RSMSSB Exams training & expert lecture delivery across districts",
+      year: "6+ Years",
       icon: Star,
       color: "from-rose-500/20 to-red-500/10 border-rose-500/20"
     },
@@ -97,14 +97,14 @@ export default function FounderProfile() {
             <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/25">
               <Award className="h-4 w-4 text-[#F59E0B]" />
               <span className="text-xs font-mono font-bold tracking-wider text-[#0F172A] uppercase">
-                EXPERT FACULTY & CHAMPIONS OF GENIUS PATH
+                FOUNDING TEACHER & FIRST BATCH STORY
               </span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-display font-black tracking-tight text-[#0F172A]">
               Meet Our Founder & Explore Student Work
             </h2>
             <p className="text-sm font-sans text-slate-600 max-w-2xl font-light">
-              We operate with structural transparency. Learn from highly experienced instructors verified by India's biggest certifications.
+              We’re building the coaching openly and simply. Learn from the founding teacher and the first notes, tests, and study systems being shaped for new students.
             </p>
           </div>
 
@@ -138,15 +138,15 @@ export default function FounderProfile() {
         {activeTab === "founder" ? (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start animate-fadeIn">
             {/* Left side: Founder Image frame & Quote */}
-            <div className="lg:col-span-4 relative group">
+            <div className="lg:col-span-4 relative group flex justify-center lg:justify-start">
               <div className="absolute -inset-1.5 bg-gradient-to-tr from-[#F59E0B] to-amber-700 rounded-3xl blur opacity-25 group-hover:opacity-40 transition duration-500"></div>
               
-              <div className="relative rounded-3xl bg-[#0F172A] border border-indigo-950/80 p-6 shadow-2xl overflow-hidden text-center space-y-6">
-                <div className="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-[#F59E0B] shadow-xl relative animate-pulse-slow">
+              <div className="relative rounded-3xl bg-[#0F172A] border border-indigo-950/80 p-6 shadow-2xl overflow-hidden text-center space-y-6 max-w-[20rem] lg:max-w-none w-full">
+                <div className="w-36 h-36 mx-auto rounded-full overflow-hidden border-4 border-[#F59E0B] shadow-xl relative animate-pulse-slow bg-white">
                   <img
-                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=300&h=300"
+                    src="/faculty-photo.jpeg"
                     alt="Dr. S. K. Choudhary"
-                    className="w-full h-full object-cover grayscale brightness-110 tracking-wideScale"
+                    className="w-full h-full object-cover object-[center_18%] grayscale brightness-110"
                   />
                   <div className="absolute bottom-0 inset-x-0 bg-slate-950/90 py-1 text-[10px] font-mono text-[#F59E0B] font-bold uppercase">
                     FOUNDER
@@ -161,18 +161,18 @@ export default function FounderProfile() {
                     MASTER EDUCATOR, EX-RAS STRATEGIST
                   </p>
                   <p className="text-xs text-slate-300 italic px-4 font-light">
-                    &ldquo;Success is not about memorizing thousands of facts; it is about building the correct strategy and testing yourself frequently under true exam environments.&rdquo;
+                    &ldquo;Success is not about memorizing everything; it is about building the right strategy and practicing consistently under real exam conditions.&rdquo;
                   </p>
                 </div>
 
                 <div className="pt-4 border-t border-indigo-950 grid grid-cols-2 gap-2 text-xs text-slate-400">
                   <div className="p-2.5 bg-slate-950/40 rounded-xl border border-indigo-950/50">
-                    <p className="text-[#F59E0B] font-black text-lg font-mono">10K+</p>
-                    <p className="text-[10px] uppercase font-bold text-slate-400">Mentored Alumns</p>
+                    <p className="text-[#F59E0B] font-black text-lg font-mono">New</p>
+                    <p className="text-[10px] uppercase font-bold text-slate-400">Founding Batch</p>
                   </div>
                   <div className="p-2.5 bg-slate-950/40 rounded-xl border border-indigo-950/50">
-                    <p className="text-[#F59E0B] font-black text-lg font-mono">7+ Yrs</p>
-                    <p className="text-[10px] uppercase font-bold text-slate-400">Pedagogy Exp</p>
+                    <p className="text-[#F59E0B] font-black text-lg font-mono">Fresh</p>
+                    <p className="text-[10px] uppercase font-bold text-slate-400">Start</p>
                   </div>
                 </div>
               </div>
@@ -225,7 +225,7 @@ export default function FounderProfile() {
                 Work by Our Champions
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 font-sans font-light">
-                Explore the premium notes, answers sheet outlines, and strategy logs authored by students who stood amongst the high ranks of Rajasthan state competitive examinations.
+                Explore the notes, answer outlines, and strategy logs being built alongside the first student batches.
               </p>
             </div>
 

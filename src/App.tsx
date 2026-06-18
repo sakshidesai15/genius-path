@@ -191,10 +191,7 @@ export default function App() {
           )}
 
           {currentPath === "/results" && (
-            <PageResults
-              testimonials={testimonialsList}
-              onNavigate={handleNavigate}
-            />
+            <PageResults onNavigate={handleNavigate} />
           )}
 
           {currentPath === "/faculty" && (

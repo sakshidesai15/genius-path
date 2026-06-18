@@ -19,7 +19,7 @@ export default function PageAnnouncements() {
       tag: "NEW BATCH COMMENCEMENT",
       title: "RAS Foundations (Pre + Mains) Offline/Online Hybrid batch starts June 18, 2026",
       date: "June 07, 2026",
-      desc: "Limited offline seats in Tonk campus. Registrations open synchronously on Student dashboards. First 50 students score a 15% discount fee deduction.",
+      desc: "Limited seats in Tonk and online. Registrations are open now for the first small batches.",
       isCrucial: true
     },
     {
@@ -35,7 +35,7 @@ export default function PageAnnouncements() {
       tag: "SCHOLARSHIP ANNOUNCEMENT",
       title: "Rajasthan Merit scholarship challenge scheduled on June 15, 2026",
       date: "June 01, 2026",
-      desc: "Take our simulated offline test at Tonk bypass campus. 10 toppers earn complete free hostel boardings and 100% tuition coverage for full RAS foundations.",
+      desc: "Take our simulated offline test at Tonk bypass campus. Early-batch students may receive launch offers and guided support.",
       isCrucial: true
     },
     {
@@ -43,7 +43,7 @@ export default function PageAnnouncements() {
       tag: "REVISION MATERIAL ALERT",
       title: "Economic Review of Rajasthan 2025-2026 BulletMindmaps issued",
       date: "May 28, 2026",
-      desc: "Get state growth stats, water projects tables, & dynamic graphs. Free download accessible for all students globally.",
+      desc: "Get state growth stats, water projects tables, & dynamic graphs. Free download accessible for students in the new launch period.",
       isCrucial: false
     }
   ];
@@ -63,7 +63,7 @@ export default function PageAnnouncements() {
             Announcements & <span className="text-[#F59E0B]">Batch Notifications</span>
           </h1>
           <p className="text-blue-105 text-blue-100 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium">
-            Stay ahead with micro details on state syllabus revisions, upcoming physical batches, free mock testing calendars, & ex-officer seminars.
+            Stay ahead with micro details on syllabus revisions, upcoming batches, mock testing calendars, and orientation sessions.
           </p>
         </div>
       </section>

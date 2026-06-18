@@ -34,7 +34,7 @@ export default function Testimonials() {
             Real Stories From Real Toppers
           </h2>
           <p className="text-sm sm:text-base text-slate-650 font-light">
-            Every year, thousands of students from small towns across Rajasthan crack elite administrative positions using our accessible pedagogical framework. Hear their stories.
+            We’re just starting out, so this section will grow as the first batches move through the course. For now, it’s a place to share student feedback.
           </p>
         </div>
 

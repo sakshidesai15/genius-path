@@ -5,38 +5,38 @@ export default function WhyChoose() {
   const points = [
     {
       icon: Users,
-      title: "Experienced Bureaucratic Faculty",
-      desc: "Learn from top administrative educators, ex-RPS officers, and subject scholars who know exactly how to decode the RPSC examiners' mindset.",
-      badge: "Expert Mentors"
+      title: "Focused Founding Teacher",
+      desc: "Learn from a small founding team that is building the coaching from the ground up with clear explanations and practical practice.",
+      badge: "Expert Teachers"
     },
     {
       icon: BookOpen,
-      title: "Highly Updated Study Material",
-      desc: "Our study content is rigorously updated. Micro-bullet summaries and structured flowcharts cover Rajasthan's changed 50-district geography flawlessly.",
+      title: "Fresh Study Material",
+      desc: "Our notes are being built for the first batches with simple summaries, clean structure, and exam-focused coverage.",
       badge: "Updated 2026 Model"
     },
     {
       icon: Calendar,
       title: "Daily News & Current Affairs Hub",
-      desc: "Sovereign PIB bulletins, Rajasthan Sujas, and prominent newspapers condensed into highly readable direct bullet notes and immediate daily MCQs.",
+      desc: "Simple current affairs notes, Rajasthan updates, and quick MCQs prepared for students who want steady, manageable revision.",
       badge: "Sujas & PIB Integrated"
     },
     {
       icon: Compass,
-      title: "Strict Exam-Oriented Preparation",
-      desc: "No unnecessary details. We guide you strictly through the syllabus boundaries so that every minute of study converts into state exam marks.",
+      title: "Clear Exam-Oriented Preparation",
+      desc: "No unnecessary overload. We keep the path simple so every minute of study goes toward the syllabus that matters.",
       badge: "Curated Strategy"
     },
     {
       icon: Trophy,
       title: "Regular Subjective & OMR Mock Tests",
-      desc: "Attempt mock tests that simulate exact exam conditions. RAS aspirants receive direct personal audio evaluation on their subjective Answer Copies.",
+      desc: "Practice tests are being rolled out in a small, practical format so students can build confidence step by step.",
       badge: "OMR & Mains Evaluation"
     },
     {
       icon: IndianRupee,
-      title: "Uncompromisingly Affordable Pricing",
-      desc: "Premium education should be accessible to all. Best-in-class coaching at 1/10th of offline pricing. No hidden fees or recurring subscriptions.",
+      title: "Accessible Pricing",
+      desc: "We keep pricing straightforward for the first batches, without hidden fees or unnecessary add-ons.",
       badge: "Bharat Access Project"
     }
   ];
@@ -55,11 +55,11 @@ export default function WhyChoose() {
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-display font-black tracking-tight text-[#0F172A]">
-            Why Hundreds of Toppers Swear By <br />
+            Why New Students Are Joining <br />
             <span className="gold-gradient-text uppercase font-black">Genius Path</span>
           </h2>
           <p className="text-sm sm:text-base text-[#1E293B] font-light leading-relaxed">
-            Unlike traditional offline centers or generic educational apps, we focus strictly on Rajasthan's highly specialized testing patterns with dedicated interactive technology.
+            Unlike traditional offline centers or generic educational apps, we’re focused on keeping the first batches simple, personal, and easy to follow.
           </p>
         </div>
 

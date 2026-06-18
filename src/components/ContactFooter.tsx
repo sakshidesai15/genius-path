@@ -62,7 +62,7 @@ export default function ContactFooter() {
             </div>
 
             <p className="text-sm font-sans leading-relaxed text-slate-300 font-light">
-              We are Rajasthan's premium digital education ecosystem, empowering rural and urban aspirants to dominate civil and subordinate examinations with scientific pedagogy.
+              We are a newly launched Rajasthan coaching platform focused on small batches, clear teaching, and simple support for civil and subordinate exam aspirants.
             </p>
 
             {/* Micro Details list card */}

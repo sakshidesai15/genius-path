@@ -47,7 +47,7 @@ export default function Hero({ onJoinNow, onWatchDemo }: HeroProps) {
             <div className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-slate-900/90 border border-slate-800 shadow-inner">
               <span className="flex h-2 w-2 rounded-full bg-amber-500 animate-pulse"></span>
               <span className="text-xs font-mono font-medium text-slate-300">
-                ⭐ Rajasthan Exam Preparation Gold Standard
+                Newly Launched Rajasthan Coaching
               </span>
               <Sparkles className="h-3 w-3 text-amber-400 animate-bounce" />
             </div>
@@ -109,16 +109,16 @@ export default function Hero({ onJoinNow, onWatchDemo }: HeroProps) {
             {/* Quick trust metrics */}
             <div className="pt-6 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0 border-t border-slate-900">
               <div>
-                <p className="text-2xl font-display font-extrabold text-white">10K+</p>
-                <p className="text-xs text-slate-500 font-mono">SELECTIONS</p>
+                <p className="text-2xl font-display font-extrabold text-white">New</p>
+                <p className="text-xs text-slate-500 font-mono">FOUNDING BATCH</p>
               </div>
               <div className="border-x border-slate-900 px-4">
-                <p className="text-2xl font-display font-extrabold text-amber-500">200+</p>
-                <p className="text-xs text-slate-500 font-mono">MOCK PAPERS</p>
+                <p className="text-2xl font-display font-extrabold text-amber-500">Small</p>
+                <p className="text-xs text-slate-500 font-mono">BATCH SIZE</p>
               </div>
               <div>
                 <p className="text-2xl font-display font-extrabold text-white">1:1</p>
-                <p className="text-xs text-slate-500 font-mono">MENTOR PANEL</p>
+                <p className="text-xs text-slate-500 font-mono">TEACHER SUPPORT</p>
               </div>
             </div>
           </div>
@@ -135,10 +135,10 @@ export default function Hero({ onJoinNow, onWatchDemo }: HeroProps) {
                 
                 {/* Header tag */}
                 <div className="flex items-center justify-between pb-4 border-b border-slate-800/80 mb-4 text-xs font-mono">
-                  <span className="text-slate-400">🔥 CURRENT BATCH: LIVE NOW</span>
+                  <span className="text-slate-400">🔥 FIRST BATCH: LIVE NOW</span>
                   <span className="text-amber-500 flex items-center gap-1 font-bold">
                     <Flame className="w-3.5 h-3.5 animate-bounce fill-amber-500" />
-                    942 Students Online
+                    Small Group Orientation
                   </span>
                 </div>
 

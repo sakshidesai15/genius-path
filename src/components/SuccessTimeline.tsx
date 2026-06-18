@@ -6,35 +6,35 @@ export default function SuccessTimeline() {
     {
       icon: BookOpen,
       title: "1. Learn Concepts",
-      desc: "Delve deep into comprehensive syllabus lectures led by state scholars. Build robust foundations in core subjects with easy-to-understand bilingual models.",
+      desc: "Start with short, easy-to-follow syllabus lectures that build a steady foundation in core subjects.",
       color: "border-blue-200 text-blue-600 bg-blue-50/70",
       accent: "bg-blue-500"
     },
     {
       icon: HelpCircle,
       title: "2. Practice Questions",
-      desc: "Apply concepts to topic-wise workbooks and previous-years' questions immediately after sessions. Consolidate facts with systematic explanations.",
+      desc: "Apply concepts to topic-wise workbooks and previous-year questions right after class to reinforce the basics.",
       color: "border-teal-200 text-teal-600 bg-teal-50/70",
       accent: "bg-teal-500"
     },
     {
       icon: Trophy,
       title: "3. Attempt Mock Tests",
-      desc: "Participate in real-time scheduled OMR-mimic papers and subjective answer writings. Gauge your speed, timing pressure, and question rejection metrics.",
+      desc: "Take scheduled practice papers and writing drills to build confidence and timing discipline.",
       color: "border-amber-200 text-[#F59E0B] bg-amber-50/70",
       accent: "bg-[#F59E0B]"
     },
     {
       icon: BarChart3,
       title: "4. Analyze Performance",
-      desc: "Inspect micro-level state ranking charts, time spent per correct question, and subject inaccuracies. Pivot priorities to double-down on weak syllabus sections.",
+      desc: "Review your accuracy, speed, and weak topics so you know what to revise next.",
       color: "border-purple-200 text-purple-600 bg-purple-50/70",
       accent: "bg-purple-500"
     },
     {
       icon: GraduationCap,
       title: "5. Achieve Selection",
-      desc: "Refine last-mile tips on answer copy styling with SDM and RPS experts to find your name highlighted in the coveted final selection list of RPSC/RSMSSB.",
+      desc: "Use final revision tips to feel ready for the exam and continue building toward selection.",
       color: "border-rose-200 text-rose-600 bg-rose-50/70",
       accent: "bg-rose-500"
     }
@@ -56,10 +56,10 @@ export default function SuccessTimeline() {
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-display font-black tracking-tight text-[#0F172A]">
-            Our Proven 5-Step Success Journey
+            Our Simple 5-Step Learning Path
           </h2>
           <p className="text-sm sm:text-base text-slate-650 font-light leading-relaxed">
-            Crack competitive civil exams not by sheer luck, but through our scientific methodology. Follow this pathway to achieve structured results.
+            Follow a simple, practical pathway that helps new students build confidence step by step.
           </p>
         </div>
 

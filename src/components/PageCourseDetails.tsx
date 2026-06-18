@@ -57,7 +57,7 @@ export default function PageCourseDetails({
     { q: "Is this course bilingual (Hindi/English)?", a: "Yes. All video modules, printed textbooks, study materials, mock papers, and descriptive sheets are supplied concurrently in standard Hindi and English." },
     { q: "How are my defensive/descriptive mains answers graded?", a: "Subscribers upload high-res images of their sheets through their Student Dashboard. Our team of ex-RPSC officers grades them, maps feedback markers onto the page, and lists state grades within 48 hours." },
     { q: "Will I get physical book packages delivered?", a: "Yes! Complete Target packages (RAS Foundation and School Lecturer spec books) are sent to your provided post address via Indian Post at zero extra charges." },
-    { q: "Is there a refund policy available?", a: "We offer a 100% no-questions refund protocol valid until 7 days of verified system logins." }
+    { q: "Is there a refund policy available?", a: "We offer a straightforward refund policy for the first batches; the details are shared during enrollment." }
   ];
 
   return (
@@ -156,7 +156,7 @@ export default function PageCourseDetails({
                     : "border-transparent text-slate-505 text-slate-500 hover:text-slate-800"
                 }`}
               >
-                Mentors Profile
+                Teachers Profile
               </button>
               <button
                 onClick={() => setActiveTab("demo")}
@@ -210,7 +210,7 @@ export default function PageCourseDetails({
                     </div>
                     <div className="space-y-1">
                       <h3 className="font-extrabold text-slate-900 text-lg">{course.faculty}</h3>
-                      <p className="text-xs font-mono text-[#1E40AF] uppercase tracking-widest font-bold">RPSC Mentor-In-Chief</p>
+                      <p className="text-xs font-mono text-[#1E40AF] uppercase tracking-widest font-bold">RPSC Teacher-In-Chief</p>
                       <p className="text-xs text-slate-600 mt-2 leading-relaxed font-medium">
                         D.K Meena is a distinguished educator in Rajasthan, having served extensively in administrative departments. Under his guidance, over 400+ students cleared state-level examinations.
                       </p>
@@ -219,7 +219,7 @@ export default function PageCourseDetails({
 
                   <div className="border-t border-slate-100 pt-4 grid grid-cols-2 gap-4 text-xs">
                     <div className="p-3 bg-[#F8FAFC] border border-slate-100 rounded-xl">
-                      <strong className="text-slate-850 text-slate-900 font-bold block">15+ Years</strong> Focus on RPSC exam blueprints.
+                      <strong className="text-slate-850 text-slate-900 font-bold block">Fresh Launch</strong> Focus on RPSC exam blueprints.
                     </div>
                     <div className="p-3 bg-[#F8FAFC] border border-slate-100 rounded-xl">
                       <strong className="text-slate-850 text-slate-900 font-bold block">120+ Batch Cycles</strong> Taught and guided in physical Tonk classes.
@@ -355,7 +355,7 @@ export default function PageCourseDetails({
                 </li>
                 <li className="flex gap-2.5 items-start">
                   <CheckCircle2 className="h-4 w-4 text-[#1E40AF] shrink-0 mt-0.5" />
-                  <span className="font-semibold text-slate-650">Active support chat with mentors from Tonk office</span>
+                  <span className="font-semibold text-slate-650">Active support chat with teachers from Tonk office</span>
                 </li>
               </ul>
             </div>

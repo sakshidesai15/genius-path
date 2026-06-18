@@ -61,7 +61,7 @@ export default function PageHome({
               </h1>
 
               <p className="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-                Unlock your potential for elite state RPSC & RSMSSB recruitments. Learn directly from distinguished Government Selected teachers, seasoned academic scholars, and actual exam blueprint creators.
+                Unlock your potential for RPSC & RSMSSB preparation with a newly launched, small-batch coaching setup built around clear teaching and practical practice.
               </p>
 
               {/* CTAs */}
@@ -86,15 +86,15 @@ export default function PageHome({
               <div className="grid grid-cols-3 gap-4 pt-8 border-t border-slate-100 max-w-md mx-auto lg:mx-0">
                 <div>
                   <div className="text-2xl sm:text-3xl font-black text-[#1E40AF]">06+</div>
-                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Years of Mastery</div>
+                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Fresh Launch</div>
                 </div>
                 <div>
-                  <div className="text-2xl sm:text-3xl font-black text-[#F59E0B]">100%</div>
-                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Selected Faculty</div>
+                  <div className="text-2xl sm:text-3xl font-black text-[#F59E0B]">Small</div>
+                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Batch Size</div>
                 </div>
                 <div>
-                  <div className="text-2xl sm:text-3xl font-black text-slate-900">Elite</div>
-                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Target Batches</div>
+                  <div className="text-2xl sm:text-3xl font-black text-slate-900">Live</div>
+                  <div className="text-[10px] sm:text-xs text-slate-500 font-mono tracking-wider uppercase font-semibold">Teaching Support</div>
                 </div>
               </div>
             </div>
@@ -156,11 +156,11 @@ export default function PageHome({
           <div className="text-center space-y-4 max-w-3xl mx-auto mb-16">
             <h2 className="text-xs font-mono font-bold tracking-widest text-[#1E40AF] uppercase">The Expert Collective</h2>
             <p className="text-3xl md:text-4xl font-black tracking-tight text-slate-900 leading-tight">
-              6 Years of Pedagogical Mastery, One Singular Vision
+              A Fresh Coaching Launch, One Clear Vision
             </p>
             <div className="h-1.5 w-24 bg-gradient-to-r from-[#1E40AF] to-blue-400 mx-auto rounded-full" />
             <p className="text-slate-600 font-medium">
-              Headquartered in Tonk, Genius Path is founded by a specialized team of Government Selected Selected educators dedicated to high-yield pedagogical models.
+              Headquartered in Tonk, Genius Path is being built by a small team of teachers dedicated to clear, practical preparation models.
             </p>
           </div>
 
@@ -179,9 +179,9 @@ export default function PageHome({
               <div className="w-12 h-12 rounded-xl bg-amber-50 border border-amber-100 flex items-center justify-center">
                 <ShieldCheck className="h-6 w-6 text-[#F59E0B]" />
               </div>
-              <h3 className="text-lg font-bold text-slate-900">Government Selected Faculty</h3>
+              <h3 className="text-lg font-bold text-slate-900">Founding Teacher Team</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Taught exclusively by a core team of Government Selected teachers who have personally mastered 6 years of the RPSC selection matrix.
+                Taught by a focused founding teacher team building the course from the ground up with practical notes, small batches, and direct guidance.
               </p>
             </div>
 
@@ -249,20 +249,20 @@ export default function PageHome({
 
                 <div className="grid grid-cols-2 gap-6 pt-4">
                   <div className="p-4 rounded-xl bg-[#F8FAFC] border border-slate-100">
-                    <div className="text-3xl font-black text-[#1E40AF]">94%</div>
-                    <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1 font-mono font-bold">Prelims Clear Ratio</p>
+                    <div className="text-3xl font-black text-[#1E40AF]">1:1</div>
+                    <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1 font-mono font-bold">Teacher Attention</p>
                   </div>
                   <div className="p-4 rounded-xl bg-[#F8FAFC] border border-slate-100">
-                    <div className="text-3xl font-black text-[#F59E0B]">1,450+</div>
-                    <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1 font-mono font-bold">Mains Competitors</p>
+                    <div className="text-3xl font-black text-[#F59E0B]">New</div>
+                    <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1 font-mono font-bold">Founding Batch</p>
                   </div>
                   <div className="p-4 rounded-xl bg-[#F8FAFC] border border-slate-100">
                     <div className="text-3xl font-black text-[#1E40AF]">4.9/5</div>
                     <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1 font-mono font-bold">Google Rating</p>
                   </div>
                   <div className="p-4 rounded-xl bg-[#F8FAFC] border border-slate-100">
-                    <div className="text-3xl font-black text-[#F59E0B]">100%</div>
-                    <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1 font-mono font-bold">Syllabus Decoded</p>
+                    <div className="text-3xl font-black text-[#F59E0B]">Open</div>
+                    <p className="text-[10px] text-slate-500 uppercase tracking-widest mt-1 font-mono font-bold">For New Learners</p>
                   </div>
                 </div>
 
@@ -454,7 +454,7 @@ export default function PageHome({
             </h3>
             <div className="h-1 bg-gradient-to-r from-blue-500 to-[#1E40AF] w-20 mx-auto" />
             <p className="text-slate-600 text-sm">
-              True learning results in glorious outputs. Meet our elite candidates who cleared prestigious executive state postings.
+              We’re starting small and focusing on honest learning outcomes, not inflated promises.
             </p>
           </div>
 
@@ -537,7 +537,7 @@ export default function PageHome({
                 onClick={() => onNavigate("/contact")}
                 className="w-full sm:w-auto px-8 py-4 border border-white/30 text-white font-bold hover:bg-white/10 rounded-xl text-sm transition cursor-pointer"
               >
-                Consult Academic Mentor
+                Consult Academic Teacher
               </button>
             </div>
           </div>

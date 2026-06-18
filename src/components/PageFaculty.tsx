@@ -5,13 +5,13 @@ export default function PageFaculty() {
 
   const teachers = [
     {
-      name: "Hari Ram Gurjar (Founder & Senior Mentor)",
+      name: "Hari Ram Gurjar (Founding Teacher)",
       title: "Visionary Lead — Geography & Indian Polity",
-      photo: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=300&h=300",
+      photo: "/faculty-photo.jpeg",
       subject: "Geography & Indian Polity",
-      exp: "15+ Years Mastery",
-      achieve: "The driving force behind Genius Path, personally guiding thousands of RPSC aspirants through Geography and Polity with high-yield answer-writing frameworks.",
-      feats: ["Primary Mentor for RAS PRE & Mains", "Expert in Constitutional Frameworks", "Director of Integrated Syllabus Strategy"],
+      exp: "Fresh Launch",
+      achieve: "The teacher behind Genius Path's first batch, building the coaching from the ground up with clear teaching and practical notes.",
+      feats: ["Primary Teacher for RAS PRE & Mains", "Builds Foundational Study Notes", "Shapes the First Batch Strategy"],
       objective: ["Physical Geography & Map Work", "Indian Political System MCQs", "Rajasthan GK & Regional Geography", "Constitutional Articles & Amendments"],
       subjective: ["Essay on Federalism & Centre-State Relations", "Descriptive Rajasthan River Systems", "Polity Answer Writing Frameworks", "Comparative State Geography Analysis"]
     }
@@ -26,13 +26,13 @@ export default function PageFaculty() {
 
         <div className="max-w-4xl mx-auto space-y-4 relative z-10">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/10 border border-white/20 rounded text-xs text-white font-mono tracking-widest uppercase font-bold">
-            <GraduationCap className="h-4 w-4 text-amber-300 animate-pulse" /> The Lead Mentor
+            <GraduationCap className="h-4 w-4 text-amber-300 animate-pulse" /> The Founding Teacher
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white">
             Rooted in <span className="text-[#F59E0B]">Expertise</span>
           </h1>
           <p className="text-blue-100 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium">
-            At Genius Path, we believe in focused mentorship. Connect directly with our visionary lead mentor, veteran educator of RPSC & RSMSSB Exams excellence.
+            At Genius Path, we believe in focused teaching. Connect directly with the founding teacher who is shaping the first batch experience for RPSC & RSMSSB aspirants.
           </p>
         </div>
       </section>
@@ -54,7 +54,7 @@ export default function PageFaculty() {
                     src={teacher.photo}
                     alt={teacher.name}
                     referrerPolicy="no-referrer"
-                    className="w-28 h-28 rounded-2xl object-cover border border-slate-100 shadow-sm"
+                    className="w-28 h-28 rounded-2xl object-cover object-[center_18%] border border-slate-100 shadow-sm bg-white"
                   />
                   <div className="p-2 py-1 bg-slate-50 border border-slate-100 rounded-lg text-center font-mono text-[10px] text-slate-500 font-bold">
                     Exp: <span className="text-[#1E40AF] font-bold">{teacher.exp}</span>

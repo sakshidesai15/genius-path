@@ -101,7 +101,7 @@ export default function PageEClassroom({
                 <div className="absolute inset-0 bg-stone-900 p-6 flex flex-col justify-between text-stone-200 font-mono text-xs">
                   <div className="space-y-3">
                     <span className="text-[10px] text-amber-500 block font-bold uppercase tracking-widest bg-stone-950 p-2 border border-stone-800 rounded w-fit">
-                      ✏️ MENTOR'S SMART WHITEBOARD SUMMARY
+                      ✏️ TEACHER'S SMART WHITEBOARD SUMMARY
                     </span>
                     <div className="p-4 bg-stone-900 border border-stone-850 rounded-xl space-y-2 border-dashed">
                       <h4 className="text-sm font-black text-white">Mewar Administrative Structure:</h4>
@@ -229,7 +229,7 @@ export default function PageEClassroom({
             <input
               type="text"
               required
-              placeholder="Ask mentor your live doubt..."
+              placeholder="Ask teacher your live doubt..."
               value={doubtText}
               onChange={(e) => setDoubtText(e.target.value)}
               className="flex-1 p-2.5 bg-slate-50 border border-slate-200 focus:border-[#1E40AF] focus:bg-white focus:outline-hidden rounded-xl text-xs font-sans placeholder-slate-400 text-slate-900 transition font-medium"

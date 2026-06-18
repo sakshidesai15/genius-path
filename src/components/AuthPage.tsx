@@ -339,7 +339,7 @@ export default function AuthPage({
 
               <div className="text-center">
                 <p className="text-xs text-slate-500">
-                  New to Rajasthan's premier coaching portal?{" "}
+                  New to our coaching platform?{" "}
                   <button
                     onClick={() => {
                       setMode("signup");

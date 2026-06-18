@@ -312,7 +312,7 @@ export default function StudentDashboard({
                             <div className="space-y-2 animate-fadeIn">
                               <h5 className="text-sm font-bold text-white">⭐ Rajasthan iStart Rural Innovation Grants</h5>
                               <p className="text-xs text-slate-300">Targeting young rural startup ideations. Qualified college groups get 5L grants.</p>
-                              <p className="text-xs text-slate-400">Database node: Mentored via local district DIET portals.</p>
+                              <p className="text-xs text-slate-400">Database node: Guided via local district DIET portals.</p>
                             </div>
                           )}
 
@@ -713,7 +713,7 @@ export default function StudentDashboard({
                   <div className="p-4 bg-slate-50 rounded-2xl border text-center space-y-1">
                     <p className="text-xs text-slate-500 font-mono">DOUBTS RESOLVED</p>
                     <p className="text-3xl font-display font-black text-emerald-650">14 / 14</p>
-                    <p className="text-[10px] text-slate-400 font-sans">100% resolution index</p>
+                    <p className="text-[10px] text-slate-400 font-sans">Early batch support index</p>
                   </div>
                   <div className="p-4 bg-slate-50 rounded-2xl border text-center space-y-1">
                     <p className="text-xs text-slate-500 font-mono">AVG ACCURACY</p>
@@ -803,7 +803,7 @@ export default function StudentDashboard({
                   </h4>
 
                   <p className="text-xs text-slate-650 max-w-md mx-auto leading-relaxed">
-                    For successfully clearing the **RAS Complete Foundation Milestone Assessment** with an elite scoring tier of **88.5%** accuracy, verified by standard state educational curriculum monitors.
+                    For completing the first foundation milestone assessment with strong accuracy and steady progress.
                   </p>
                 </div>
 

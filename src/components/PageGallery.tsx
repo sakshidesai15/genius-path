@@ -12,7 +12,7 @@ export default function PageGallery() {
       id: 1,
       category: "Topper Felicitations",
       title: "SDM Rank 12 Sunita Choudhary Honor Ceremony",
-      desc: "Our Chief Mentor Hari Ram Gurjar presenting the RPSC certified state medal in our Tonk bypassed seminar hall.",
+      desc: "Our Chief Teacher Hari Ram Gurjar presenting the RPSC certified state medal in our Tonk bypassed seminar hall.",
       image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=600&h=450"
     },
     {

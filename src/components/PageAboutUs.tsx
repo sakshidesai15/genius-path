@@ -4,10 +4,10 @@ import { Award, Compass, Heart, Globe, Play, Sparkles, CheckCircle2, ChevronRigh
 export default function PageAboutUs() {
 
   const milestones = [
-    { year: "Expertise", title: "6 Years of Professional Experience", desc: "Genius Path is founded on six years of dedicated pedagogical mastery, bringing a verified scientific approach to RPSC and RSMSSB examination cycles." },
-    { year: "The Edge", title: "Government Selected Pedagogy", desc: "Our core faculty consists of government-selected specialists with deep mastery over state exam patterns and assessment blueprints." },
-    { year: "The Mission", title: "Bridging the Rural Gap", desc: "Empowering aspirants in rural Barmer, Jaisalmer, Pali, and Mewar with top-tier coaching that was previously only available in costly Tonk hub." },
-    { year: "The Result", title: "Verified RPSC Success", desc: "Our proven strategies have consistently helped students secure elite ranks, including SDM and DYSP positions in recent recruitment list." }
+    { year: "Expertise", title: "Fresh Coaching Launch", desc: "Genius Path is starting with a simple, student-first approach to RPSC and RSMSSB preparation." },
+    { year: "The Edge", title: "Focused Teaching", desc: "Our teacher-led batches keep the learning clear, practical, and easy to follow." },
+    { year: "The Mission", title: "Bridging the Rural Gap", desc: "We want students from smaller towns and villages to access coaching without needing a big city setup." },
+    { year: "The Result", title: "Growing With Students", desc: "As the first batches progress, we’ll keep improving notes, classes, and support around their needs." }
   ];
 
   return (
@@ -25,7 +25,7 @@ export default function PageAboutUs() {
             Our Mission, Vision & <span className="text-[#F59E0B]">Expert Roots</span>
           </h1>
           <p className="text-blue-100 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium">
-            Genius Path is a specialized academy built on 6 years of experience and led by Government Selected teachers dedicated to bringing elite RPSC & RSMSSB Exams coaching to every village of Rajasthan.
+            Genius Path is a newly launched coaching initiative led by a founding teacher and a small team focused on simple, honest RPSC & RSMSSB preparation.
           </p>
         </div>
       </section>
