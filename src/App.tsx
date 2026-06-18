@@ -30,17 +30,38 @@ import {
 
 import { Trophy } from "lucide-react";
 
+function getPathState(pathname: string) {
+  if (pathname.startsWith("/courses/")) {
+    return {
+      currentPath: "/courses/[slug]",
+      selectedCourseId: pathname.slice("/courses/".length) || "c-ras-pre-mains",
+    };
+  }
+
+  return {
+    currentPath: pathname || "/",
+    selectedCourseId: "c-ras-pre-mains",
+  };
+}
+
 export default function App() {
-  
-  // Real path state: routing-like navigation starting at "/"
-  const [currentPath, setCurrentPath] = React.useState<string>("/");
-  
-  // Dynamic slug for course details
-  const [selectedCourseId, setSelectedCourseId] = React.useState<string>("c-ras-pre-mains");
+  const [currentPath, setCurrentPath] = React.useState<string>(() => getPathState(window.location.pathname).currentPath);
+  const [selectedCourseId, setSelectedCourseId] = React.useState<string>(() => getPathState(window.location.pathname).selectedCourseId);
 
   // Auth state
   const [isLoggedIn, setIsLoggedIn] = React.useState<boolean>(false);
   const [studentName, setStudentName] = React.useState<string>("");
+
+  React.useEffect(() => {
+    const syncFromLocation = () => {
+      const nextState = getPathState(window.location.pathname);
+      setCurrentPath(nextState.currentPath);
+      setSelectedCourseId(nextState.selectedCourseId);
+    };
+
+    window.addEventListener("popstate", syncFromLocation);
+    return () => window.removeEventListener("popstate", syncFromLocation);
+  }, []);
 
   // Clean navigation callback that updates path and scrolls to top smoothly
   const handleNavigate = (path: string) => {
@@ -48,8 +69,10 @@ export default function App() {
     if (path.startsWith("/courses/")) {
       const slug = path.split("/courses/")[1];
       setSelectedCourseId(slug);
+      window.history.pushState({}, "", `/courses/${slug}`);
       setCurrentPath("/courses/[slug]");
     } else {
+      window.history.pushState({}, "", path);
       setCurrentPath(path);
     }
     window.scrollTo({ top: 0, behavior: "smooth" });
