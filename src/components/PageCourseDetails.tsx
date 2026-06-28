@@ -219,7 +219,7 @@ export default function PageCourseDetails({
 
                   <div className="border-t border-slate-100 pt-4 grid grid-cols-2 gap-4 text-xs">
                     <div className="p-3 bg-[#F8FAFC] border border-slate-100 rounded-xl">
-                      <strong className="text-slate-850 text-slate-900 font-bold block">Fresh Launch</strong> Focus on RPSC exam blueprints.
+                      <strong className="text-slate-850 text-slate-900 font-bold block">6 Years Exp</strong> Focus on RPSC exam blueprints.
                     </div>
                     <div className="p-3 bg-[#F8FAFC] border border-slate-100 rounded-xl">
                       <strong className="text-slate-850 text-slate-900 font-bold block">120+ Batch Cycles</strong> Taught and guided in physical Tonk classes.

@@ -9,7 +9,7 @@ export default function PageFaculty() {
       title: "Visionary Lead — Geography & Indian Polity",
       photo: "/faculty-photo.jpeg",
       subject: "Geography & Indian Polity",
-      exp: "Fresh Launch",
+      exp: "6 Years Exp",
       achieve: "The teacher behind Genius Path's first batch, building the coaching from the ground up with clear teaching and practical notes.",
       feats: ["Primary Teacher for RAS PRE & Mains", "Builds Foundational Study Notes", "Shapes the First Batch Strategy"],
       objective: ["Physical Geography & Map Work", "Indian Political System MCQs", "Rajasthan GK & Regional Geography", "Constitutional Articles & Amendments"],
